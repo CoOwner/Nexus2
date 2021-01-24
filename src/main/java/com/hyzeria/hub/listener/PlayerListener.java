@@ -1,0 +1,198 @@
+package com.hyzeria.hub.listener;
+
+import com.google.common.collect.Lists;
+import com.hyzeria.hub.Hub;
+import com.hyzeria.hub.cosmetics.CosmeticPlayer;
+import lombok.RequiredArgsConstructor;
+import org.apache.commons.lang.StringUtils;
+import org.bukkit.ChatColor;
+import org.bukkit.GameMode;
+import org.bukkit.Sound;
+import org.bukkit.World;
+import org.bukkit.entity.Player;
+import org.bukkit.event.EventHandler;
+import org.bukkit.event.EventPriority;
+import org.bukkit.event.Listener;
+import org.bukkit.event.block.BlockBreakEvent;
+import org.bukkit.event.block.BlockBurnEvent;
+import org.bukkit.event.block.BlockFormEvent;
+import org.bukkit.event.block.BlockPlaceEvent;
+import org.bukkit.event.entity.CreatureSpawnEvent;
+import org.bukkit.event.entity.EntityDamageByEntityEvent;
+import org.bukkit.event.entity.EntityDamageEvent;
+import org.bukkit.event.entity.FoodLevelChangeEvent;
+import org.bukkit.event.player.*;
+import org.bukkit.event.weather.ThunderChangeEvent;
+import org.bukkit.event.weather.WeatherChangeEvent;
+
+import java.util.Arrays;
+import java.util.List;
+import java.util.UUID;
+
+@RequiredArgsConstructor
+public class PlayerListener implements Listener {
+
+    private static final String[] JOIN_MESSAGE = {
+            "&7&m" + StringUtils.repeat("-", 25),
+            "       &fWelcome to &6&lHyzeria Network",
+            "       &7Enjoy your stay!",
+            "",
+            "   &7Join our discord & stay updated @ &fhyzeria.com/discord",
+            "",
+            "       &eWesbite &7| &eStore &7| &eTwitter",
+            "&7&m" + StringUtils.repeat("-", 25)
+    };
+
+    private final Hub plugin;
+
+    private final List<UUID> jumpingUsers = Lists.newArrayList();
+
+    @EventHandler(priority = EventPriority.HIGHEST)
+    public void onAsyncPlayerPreLogin(AsyncPlayerPreLoginEvent event) {
+        this.plugin.getCosmeticManager().createData(event.getUniqueId());
+    }
+
+    @EventHandler
+    public void onPlayerJoin(PlayerJoinEvent event) {
+        Player player = event.getPlayer();
+
+        Arrays.stream(JOIN_MESSAGE)
+                .map(msg -> ChatColor.translateAlternateColorCodes('&', msg))
+                .forEach(player::sendMessage);
+
+        player.playSound(player.getLocation(), Sound.CLICK, 1F, 1F);
+
+        World world = this.plugin.getServer().getWorlds().get(0);
+        if(world != null && world.getSpawnLocation() != null) {
+            player.teleport(world.getSpawnLocation());
+        } else if(player.isOp()) {
+            player.sendMessage(ChatColor.RED + "Please set a spawn location by typing \"/setworldspawn\"!");
+        }
+
+        this.plugin.getItemManager().handleJoin(player);
+    }
+
+    @EventHandler
+    public void onPlayerQuit(PlayerQuitEvent event) {
+        CosmeticPlayer cosmeticPlayer = this.plugin.getCosmeticManager().removeData(event.getPlayer());
+
+        if(cosmeticPlayer != null) {
+            cosmeticPlayer.save();
+        }
+    }
+
+    @EventHandler
+    public void onPlayerToggleFlight(PlayerToggleFlightEvent event) {
+        Player player = event.getPlayer();
+
+        if(player.getGameMode() != GameMode.CREATIVE && !player.isFlying()) {
+            event.setCancelled(true);
+
+            player.playSound(player.getLocation(), Sound.EXPLODE, 20, 20);
+            player.setVelocity(player.getLocation().getDirection()
+                    .multiply(1.5)
+                    .setY(0.8));
+
+            player.setFlying(false);
+            player.setAllowFlight(false);
+
+            this.jumpingUsers.add(player.getUniqueId());
+        }
+    }
+
+    @EventHandler
+    public void onPlayerToggleSneak(PlayerToggleSneakEvent event) {
+        Player player = event.getPlayer();
+
+        if(this.jumpingUsers.remove(player.getUniqueId())) {
+            player.setVelocity(player.getLocation().getDirection().multiply(3.0));
+        }
+    }
+
+    @EventHandler
+    public void onPlayerMove(PlayerMoveEvent event) {
+        Player player = event.getPlayer();
+
+        if(player.isOnGround()) {
+            this.jumpingUsers.remove(player.getUniqueId());
+            player.setAllowFlight(true);
+        }
+    }
+
+    @EventHandler
+    public void onBlockBreak(BlockBreakEvent event) {
+        if(!event.getPlayer().hasPermission("hub.build")) {
+            event.setCancelled(true);
+        }
+    }
+
+    @EventHandler
+    public void onBlockPlace(BlockPlaceEvent event) {
+        if(!event.getPlayer().hasPermission("hub.build")) {
+            event.setCancelled(true);
+        }
+    }
+
+    @EventHandler
+    public void onPlayerBucketEmpty(PlayerBucketEmptyEvent event) {
+        if(!event.getPlayer().hasPermission("hub.build")) {
+            event.setCancelled(true);
+        }
+    }
+
+    @EventHandler
+    public void onPlayerBucketFill(PlayerBucketFillEvent event) {
+        if(!event.getPlayer().hasPermission("hub.build")) {
+            event.setCancelled(true);
+        }
+    }
+
+    @EventHandler
+    public void onWeatherChange(WeatherChangeEvent event) {
+        if(event.toWeatherState()) {
+            event.setCancelled(true);
+        }
+    }
+
+    @EventHandler
+    public void onThunderChange(ThunderChangeEvent event) {
+        if(event.toThunderState()) {
+            event.setCancelled(true);
+        }
+    }
+
+    @EventHandler
+    public void onFoodLevelChange(FoodLevelChangeEvent event) {
+        event.setCancelled(true);
+    }
+
+    @EventHandler
+    public void onEntityDamage(EntityDamageEvent event) {
+        event.setCancelled(true);
+    }
+
+    @EventHandler
+    public void onEntityDamageByEntity(EntityDamageByEntityEvent event) {
+        event.setCancelled(true);
+    }
+
+    @EventHandler
+    public void onCreatureSpawn(CreatureSpawnEvent event) {
+        event.setCancelled(true);
+    }
+
+    @EventHandler
+    public void onPlayerDropItem(PlayerDropItemEvent event) {
+        event.setCancelled(true);
+    }
+
+    @EventHandler
+    public void onBlockBurn(BlockBurnEvent event) {
+        event.setCancelled(true);
+    }
+
+    @EventHandler
+    public void onBlockForm(BlockFormEvent event) {
+        event.setCancelled(true);
+    }
+}

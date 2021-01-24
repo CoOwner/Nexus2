@@ -1,0 +1,49 @@
+package com.hyzeria.hub.cosmetics;
+
+import com.google.common.collect.Maps;
+import com.hyzeria.hub.Hub;
+import com.hyzeria.hub.cosmetics.armor.ArmorRunnable;
+import com.hyzeria.hub.cosmetics.particle.ParticleRunnable;
+import com.hyzeria.pivot.Pivot;
+import com.mongodb.client.MongoCollection;
+import lombok.Getter;
+import org.bson.Document;
+import org.bukkit.entity.Player;
+
+import java.util.Map;
+import java.util.UUID;
+
+public class CosmeticManager {
+
+    private final Map<UUID, CosmeticPlayer> cosmeticPlayerMap;
+
+    @Getter
+    private final MongoCollection<Document> cosmeticsCollection;
+
+    public CosmeticManager(Hub plugin) {
+        this.cosmeticPlayerMap = Maps.newHashMap();
+        this.cosmeticsCollection = Pivot.getInstance().getMongoHandler().getMongoDatabase().getCollection("hub_cosmetics");
+
+        plugin.getServer().getScheduler().runTaskTimerAsynchronously(plugin, new ArmorRunnable(plugin), 20L, 1L);
+        plugin.getServer().getScheduler().runTaskTimerAsynchronously(plugin, new ParticleRunnable(plugin), 20L, 1L);
+    }
+
+    public void createData(UUID uuid) {
+        CosmeticPlayer cosmeticPlayer = new CosmeticPlayer(uuid);
+        cosmeticPlayer.load();
+
+        this.cosmeticPlayerMap.putIfAbsent(uuid, cosmeticPlayer);
+    }
+
+    public CosmeticPlayer removeData(Player player) {
+        return this.cosmeticPlayerMap.remove(player.getUniqueId());
+    }
+
+    public CosmeticPlayer getCosmeticPlayer(Player player) {
+        return this.cosmeticPlayerMap.get(player.getUniqueId());
+    }
+
+    public CosmeticPlayer getCosmeticPlayer(UUID uuid) {
+        return this.cosmeticPlayerMap.get(uuid);
+    }
+}
