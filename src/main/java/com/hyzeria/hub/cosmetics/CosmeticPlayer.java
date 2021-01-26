@@ -7,8 +7,9 @@ import com.google.gson.JsonParser;
 import com.hyzeria.hub.Hub;
 import com.hyzeria.hub.cosmetics.armor.ArmorOutfit;
 import com.hyzeria.hub.cosmetics.armor.ArmorPart;
-import com.hyzeria.hub.cosmetics.particle.ParticleFormat;
+import com.hyzeria.hub.cosmetics.particle.format.ParticleFormat;
 import com.hyzeria.hub.cosmetics.particle.ParticleType;
+import com.hyzeria.hub.cosmetics.pet.Pet;
 import com.mongodb.client.model.ReplaceOptions;
 import lombok.Getter;
 import lombok.RequiredArgsConstructor;
@@ -34,6 +35,9 @@ public class CosmeticPlayer {
 
     @Getter @Setter
     private ParticleType particleType;
+
+    @Getter @Setter
+    private Pet activePet;
 
     @Getter
     private final ArmorPart[] parts = new ArmorPart[4];
@@ -62,6 +66,7 @@ public class CosmeticPlayer {
 
         this.particleFormat = ParticleFormat.getFormat(document.getString("particle_format"));
         this.particleType = ParticleType.getType(document.getString("particle_type"));
+        this.activePet = Hub.getInstance().getPetManager().getPet(document.getString("pet"));
     }
 
     public void save() {
@@ -85,6 +90,7 @@ public class CosmeticPlayer {
         document.put("armor_parts", array.toString());
         document.put("particle_format", this.particleFormat != null ? this.particleFormat.name() : null);
         document.put("particle_type", this.particleType != null ? this.particleType.name() : null);
+        document.put("pet", this.activePet != null ? this.activePet.getName() : null);
 
         Hub.getInstance().getCosmeticManager().getCosmeticsCollection().replaceOne(
                 eq("uuid", this.uuid.toString()),

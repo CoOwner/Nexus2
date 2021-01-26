@@ -5,9 +5,8 @@ import com.google.common.collect.Maps;
 import com.hyzeria.hub.Hub;
 import com.hyzeria.hub.cosmetics.CosmeticPlayer;
 import com.hyzeria.hub.cosmetics.CosmeticsMenu;
-import com.hyzeria.hub.cosmetics.particle.ParticleFormat;
+import com.hyzeria.hub.cosmetics.particle.format.ParticleFormat;
 import com.hyzeria.hub.cosmetics.particle.ParticleType;
-import com.hyzeria.hub.util.ParticleEffect;
 import com.hyzeria.nucleus.menu.Button;
 import com.hyzeria.nucleus.menu.Menu;
 import com.hyzeria.nucleus.menu.buttons.BackButton;
@@ -79,65 +78,108 @@ public class ParticleMenu extends Menu {
                     }
 
                     cosmeticPlayer.setParticleType(type);
-                    cosmeticPlayer.setParticleFormat(ParticleFormat.TRAIL);
+                    cosmeticPlayer.setParticleFormat(type.getFormat() != null ? type.getFormat() : ParticleFormat.TRAIL);
+                    cosmeticPlayer.getParticleFormat().getParticleFormatType().start(player.getUniqueId());
 
                     player.sendMessage(ChatColor.GREEN + "You've selected " + ChatColor.RESET + type.getName() + ChatColor.GREEN + " particle.");
                 }
             });
 
-            slot += slot == 17 || slot == 26 || slot == 35 || slot == 44 || slot == 53 ? 3 : 1;
+            slot += slot == 16 || slot == 25 || slot == 34 || slot == 43 || slot == 52 ? 3 : 1;
         }
 
-        buttons.put(31, new Button() {
-            @Override
-            public String getName(Player player) {
-                return null;
-            }
-
-            @Override
-            public List<String> getDescription(Player player) {
-                return null;
-            }
-
-            @Override
-            public Material getMaterial(Player player) {
-                return null;
-            }
-
-            @Override
-            public ItemStack getButtonItem(Player player) {
-                ParticleFormat format = cosmeticPlayer.getParticleFormat();
-
-                return ItemBuilder.of(Material.ITEM_FRAME)
-                        .name("&aChange Format")
-                        .setLore(ImmutableList.of(
-                                "&7&m" + StringUtils.repeat("-", 30),
-                                "&7Formats:",
-                                (format == ParticleFormat.TRAIL ? "&9" : "&7") + "➜ &fTrail",
-                                (format == ParticleFormat.SPIRAL ? "&9" : "&7") + "➜ &fSpiral",
-                                (format == ParticleFormat.DOUBLE_SPIRAL ? "&9" : "&7") + "➜ &fDouble Spiral",
-                                (format == ParticleFormat.HALO ? "&9" : "&7") + "➜ &fHalo",
-                                (format == ParticleFormat.CHROMA ? "&9" : "&7") + "➜ &fChroma",
-                                "&7Left-Click to select next format.",
-                                "&7Right-Click to select previous format.",
-                                "&eClick to change particles format.",
-                                "&7&m" + StringUtils.repeat("-", 30)
-                        )).build();
-            }
-
-            @Override
-            public void clicked(Player player, int slot, ClickType clickType) {
-                if(cosmeticPlayer.getParticleType() == null) {
-                    player.sendMessage(ChatColor.RED + "Particle must be selected to change a format.");
-                    return;
+        if(cosmeticPlayer.getParticleType() != null) {
+            buttons.put(4, new Button() {
+                @Override
+                public String getName(Player player) {
+                    return ChatColor.RED + ChatColor.BOLD.toString() + "Remove Current Particle";
                 }
 
-                cosmeticPlayer.setParticleFormat(clickType.isLeftClick() ? cosmeticPlayer.getParticleFormat().next() : cosmeticPlayer.getParticleFormat().previous());
-                player.sendMessage(ChatColor.GREEN + "You've changed particle format to " + ChatColor.RESET + cosmeticPlayer.getParticleFormat().getName() + ChatColor.GREEN + '!');
-            }
-        });
+                @Override
+                public List<String> getDescription(Player player) {
+                    return null;
+                }
+
+                @Override
+                public Material getMaterial(Player player) {
+                    return Material.CAULDRON_ITEM;
+                }
+
+                @Override
+                public void clicked(Player player, int slot, ClickType clickType) {
+                    if(cosmeticPlayer.getParticleType() == null) {
+                        player.sendMessage(ChatColor.RED + "You don't have any particle selected.");
+                        return;
+                    }
+
+                    cosmeticPlayer.setParticleType(null);
+                    cosmeticPlayer.setParticleFormat(null);
+
+                    player.sendMessage(ChatColor.GREEN + "You've disabled your particle.");
+                }
+            });
+        }
+
+        if(cosmeticPlayer.getParticleType() != null && cosmeticPlayer.getParticleType().getFormat() == null) {
+            buttons.put(31, new Button() {
+                @Override
+                public String getName(Player player) {
+                    return null;
+                }
+
+                @Override
+                public List<String> getDescription(Player player) {
+                    return null;
+                }
+
+                @Override
+                public Material getMaterial(Player player) {
+                    return null;
+                }
+
+                @Override
+                public ItemStack getButtonItem(Player player) {
+                    ParticleFormat format = cosmeticPlayer.getParticleFormat();
+
+                    return ItemBuilder.of(Material.ITEM_FRAME)
+                            .name("&aChange Format")
+                            .setLore(ImmutableList.of(
+                                    "&7&m" + StringUtils.repeat("-", 30),
+                                    "&7Formats:",
+                                    (format == ParticleFormat.TRAIL ? "&9" : "&7") + "➜ &fTrail",
+                                    (format == ParticleFormat.SPIRAL ? "&9" : "&7") + "➜ &fSpiral",
+                                    (format == ParticleFormat.DOUBLE_SPIRAL ? "&9" : "&7") + "➜ &fDouble Spiral",
+                                    (format == ParticleFormat.HALO ? "&9" : "&7") + "➜ &fHalo",
+                                    "",
+                                    "&7Left-Click to select next format.",
+                                    "&7Right-Click to select previous format.",
+                                    "",
+                                    "&eClick to change particles format.",
+                                    "&7&m" + StringUtils.repeat("-", 30)
+                            )).build();
+                }
+
+                @Override
+                public void clicked(Player player, int slot, ClickType clickType) {
+                    if (cosmeticPlayer.getParticleType() == null) {
+                        player.sendMessage(ChatColor.RED + "Particle must be selected to change a format.");
+                        return;
+                    }
+
+                    cosmeticPlayer.setParticleFormat(clickType.isLeftClick() ? cosmeticPlayer.getParticleFormat().next() : cosmeticPlayer.getParticleFormat().previous());
+                    cosmeticPlayer.getParticleFormat().getParticleFormatType().start(player.getUniqueId());
+
+                    player.sendMessage(ChatColor.GREEN + "You've changed particle format to " + ChatColor.RESET + cosmeticPlayer.getParticleFormat().getName() + ChatColor.GREEN + '!');
+                }
+            });
+        }
 
         return buttons;
+    }
+
+    @Override
+    public boolean isPlaceholder() {
+        return true;
     }
 
     @Override

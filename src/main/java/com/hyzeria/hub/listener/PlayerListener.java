@@ -70,6 +70,17 @@ public class PlayerListener implements Listener {
         }
 
         this.plugin.getItemManager().handleJoin(player);
+
+        CosmeticPlayer cosmeticPlayer = this.plugin.getCosmeticManager().getCosmeticPlayer(player);
+        if(cosmeticPlayer != null) {
+            if(cosmeticPlayer.getParticleType() != null && cosmeticPlayer.getParticleFormat() != null) {
+                cosmeticPlayer.getParticleFormat().getParticleFormatType().start(player.getUniqueId());
+            }
+
+            if(cosmeticPlayer.getActivePet() != null) {
+                this.plugin.getPetManager().spawnPet(player, cosmeticPlayer, cosmeticPlayer.getActivePet());
+            }
+        }
     }
 
     @EventHandler

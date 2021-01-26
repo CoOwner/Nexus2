@@ -15,6 +15,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Map.Entry;
+import java.util.stream.Collectors;
 
 import static com.hyzeria.hub.util.ReflectionUtils.*;
 
@@ -463,7 +464,7 @@ public enum ParticleEffect {
 	 *             If the particle effect requires water and none is at the center location
 	 * @see ParticlePacket
 	 * @see ParticlePacket#sendTo(Location, double) */
-	public void display(float offsetX, float offsetY, float offsetZ, float speed, int amount, Location center, double range)
+	public void display(float offsetX, float offsetY, float offsetZ, float speed, int amount, Location center, Player player)
 			throws ParticleVersionException, ParticleDataException, IllegalArgumentException {
 		if(!isSupported()) {
 			throw new ParticleVersionException("This particle effect isn't supported by your server version");
@@ -474,7 +475,7 @@ public enum ParticleEffect {
 		if(hasProperty(ParticleProperty.REQUIRES_WATER) && !isWater(center)) {
 			throw new IllegalArgumentException("There is no water at the center location");
 		}
-		new ParticlePacket(this, offsetX, offsetY, offsetZ, speed, amount, range > 256, null).sendTo(center, range);
+		new ParticlePacket(this, offsetX, offsetY, offsetZ, speed, amount, false, null).sendTo(center, Bukkit.getOnlinePlayers().stream().filter(o -> player.getUniqueId().equals(o.getUniqueId()) || o.canSee(player)).collect(Collectors.toList()));
 	}
 
 	/** Displays a particle effect which is only visible for the specified players

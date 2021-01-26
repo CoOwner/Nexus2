@@ -4,6 +4,7 @@ import com.google.common.collect.ImmutableList;
 import com.google.common.collect.Maps;
 import com.hyzeria.hub.cosmetics.armor.menu.ArmorMenu;
 import com.hyzeria.hub.cosmetics.particle.menu.ParticleMenu;
+import com.hyzeria.hub.cosmetics.pet.menu.PetMenu;
 import com.hyzeria.nucleus.menu.Button;
 import com.hyzeria.nucleus.menu.Menu;
 import org.bukkit.ChatColor;
@@ -82,7 +83,39 @@ public class CosmeticsMenu extends Menu {
             }
         });
 
+        buttons.put(15, new Button() {
+            @Override
+            public String getName(Player player) {
+                return ChatColor.AQUA + "Pets";
+            }
+
+            @Override
+            public List<String> getDescription(Player player) {
+                return ImmutableList.of(
+                        ChatColor.GRAY + "Spawn a pet of your",
+                        ChatColor.GRAY + "choice to follow you around.",
+                        "",
+                        ChatColor.GOLD + "Click to browse pets."
+                );
+            }
+
+            @Override
+            public Material getMaterial(Player player) {
+                return Material.PORK;
+            }
+
+            @Override
+            public void clicked(Player player, int slot, ClickType clickType) {
+                new PetMenu().openMenu(player);
+            }
+        });
+
         return buttons;
+    }
+
+    @Override
+    public boolean isPlaceholder() {
+        return true;
     }
 
     @Override

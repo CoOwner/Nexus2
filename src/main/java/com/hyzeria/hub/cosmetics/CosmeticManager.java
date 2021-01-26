@@ -3,7 +3,8 @@ package com.hyzeria.hub.cosmetics;
 import com.google.common.collect.Maps;
 import com.hyzeria.hub.Hub;
 import com.hyzeria.hub.cosmetics.armor.ArmorRunnable;
-import com.hyzeria.hub.cosmetics.particle.ParticleRunnable;
+import com.hyzeria.hub.cosmetics.particle.format.ParticleFormat;
+import com.hyzeria.hub.cosmetics.particle.format.impl.*;
 import com.hyzeria.pivot.Pivot;
 import com.mongodb.client.MongoCollection;
 import lombok.Getter;
@@ -25,7 +26,12 @@ public class CosmeticManager {
         this.cosmeticsCollection = Pivot.getInstance().getMongoHandler().getMongoDatabase().getCollection("hub_cosmetics");
 
         plugin.getServer().getScheduler().runTaskTimerAsynchronously(plugin, new ArmorRunnable(plugin), 20L, 1L);
-        plugin.getServer().getScheduler().runTaskTimerAsynchronously(plugin, new ParticleRunnable(plugin), 20L, 1L);
+
+        ParticleFormat.TRAIL.setParticleFormatType(new TrailFormat());
+        ParticleFormat.SPIRAL.setParticleFormatType(new SpiralFormat());
+        ParticleFormat.DOUBLE_SPIRAL.setParticleFormatType(new DoubleSpiralFormat());
+        ParticleFormat.HALO.setParticleFormatType(new HaloFormat());
+        ParticleFormat.CHROMA.setParticleFormatType(new ChromaFormat());
     }
 
     public void createData(UUID uuid) {

@@ -82,6 +82,11 @@ public class ArmorsMenu extends PaginatedMenu {
     }
 
     @Override
+    public boolean isPlaceholder() {
+        return true;
+    }
+
+    @Override
     public boolean isUpdateAfterClick() {
         return true;
     }

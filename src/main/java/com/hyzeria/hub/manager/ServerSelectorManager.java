@@ -3,6 +3,7 @@ package com.hyzeria.hub.manager;
 import com.google.common.collect.Lists;
 import com.google.common.collect.Maps;
 import com.hyzeria.hub.Hub;
+import com.hyzeria.nucleus.menu.Menu;
 import com.hyzeria.nucleus.util.ItemBuilder;
 import lombok.Getter;
 import me.joeleoli.portal.shared.server.ServerData;
@@ -19,6 +20,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Optional;
 import java.util.function.Consumer;
+import java.util.stream.IntStream;
 
 public class ServerSelectorManager {
 
@@ -216,6 +218,9 @@ public class ServerSelectorManager {
                     "&7- Grace Period",
                     "&7&m-----------------------------------"
             ));
+
+            IntStream.range(0, this.inventory.getSize()).filter((i) -> this.inventory.getItem(i) == null).forEach((i) ->
+                    this.inventory.setItem(i, ItemBuilder.of(Material.STAINED_GLASS_PANE).data((short) 15).build()));
         }, 20, 20L);
     }
 
