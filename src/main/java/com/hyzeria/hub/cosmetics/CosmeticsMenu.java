@@ -5,12 +5,12 @@ import com.google.common.collect.Maps;
 import com.hyzeria.hub.cosmetics.armor.menu.ArmorMenu;
 import com.hyzeria.hub.cosmetics.particle.menu.ParticleMenu;
 import com.hyzeria.hub.cosmetics.pet.menu.PetMenu;
-import com.hyzeria.nucleus.menu.Button;
-import com.hyzeria.nucleus.menu.Menu;
 import org.bukkit.ChatColor;
 import org.bukkit.Material;
 import org.bukkit.entity.Player;
 import org.bukkit.event.inventory.ClickType;
+import rip.mine.spartan.menu.Button;
+import rip.mine.spartan.menu.Menu;
 
 import java.util.List;
 import java.util.Map;
@@ -92,8 +92,12 @@ public class CosmeticsMenu extends Menu {
             @Override
             public List<String> getDescription(Player player) {
                 return ImmutableList.of(
-                        ChatColor.GRAY + "Spawn a pet of your",
-                        ChatColor.GRAY + "choice to follow you around.",
+                        ChatColor.GRAY + "A lot of pets",
+                        ChatColor.GRAY + "are spawning around you.",
+                        "",
+                        ChatColor.RED + ChatColor.BOLD.toString() + "WARNING!",
+                        ChatColor.AQUA + "Make sure you have all",
+                        ChatColor.AQUA + "pets enabled!",
                         "",
                         ChatColor.GOLD + "Click to browse pets."
                 );

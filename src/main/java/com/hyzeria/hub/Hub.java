@@ -11,7 +11,6 @@ import com.hyzeria.hub.listener.PlayerListener;
 import com.hyzeria.hub.manager.ItemManager;
 import com.hyzeria.hub.manager.ServerSelectorManager;
 import com.hyzeria.hub.scoreboard.HubScoreGetter;
-import com.hyzeria.nucleus.Nucleus;
 import lombok.Getter;
 import org.bukkit.entity.Entity;
 import org.bukkit.entity.Player;
@@ -45,7 +44,7 @@ public class Hub extends JavaPlugin implements PluginMessageListener {
         ImmutableList.of(
                 SettingsCommand.class,
                 CosmeticsCommand.class
-        ).forEach(Nucleus.getInstance().getCommandHandler()::registerClass);
+        ).forEach(Spartan.getInstance().getCommandHandler()::registerClass);
 
         this.getServer().getMessenger().registerOutgoingPluginChannel(this, "BungeeCord");
         this.getServer().getMessenger().registerIncomingPluginChannel(this, "BungeeCord", this);

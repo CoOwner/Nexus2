@@ -18,19 +18,17 @@
         </dependency>
 
         <dependency>
-            <groupId>com.hyzeria</groupId>
-            <artifactId>nucleus</artifactId>
+            <groupId>rip.mine</groupId>
+            <artifactId>spartan</artifactId>
             <version>1.0-SNAPSHOT</version>
-            <scope>system</scope>
-            <systemPath>${project.basedir}/libs/nucleus-1.0-SNAPSHOT.jar</systemPath>
+            <scope>provided</scope>
         </dependency>
 
         <dependency>
-            <groupId>com.hyzeria.pivot</groupId>
-            <artifactId>Pivot</artifactId>
-            <version>1.0-SNAPSHOT</version>
-            <scope>system</scope>
-            <systemPath>${project.basedir}/libs/Pivot-1.0-SNAPSHOT.jar</systemPath>
+            <groupId>rip.mine</groupId>
+            <artifactId>falcon</artifactId>
+            <version>1.0</version>
+            <scope>provided</scope>
         </dependency>
 
         <dependency>

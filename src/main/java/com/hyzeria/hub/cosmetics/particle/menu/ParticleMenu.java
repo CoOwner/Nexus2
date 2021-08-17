@@ -7,10 +7,12 @@ import com.hyzeria.hub.cosmetics.CosmeticPlayer;
 import com.hyzeria.hub.cosmetics.CosmeticsMenu;
 import com.hyzeria.hub.cosmetics.particle.format.ParticleFormat;
 import com.hyzeria.hub.cosmetics.particle.ParticleType;
-import com.hyzeria.nucleus.menu.Button;
-import com.hyzeria.nucleus.menu.Menu;
-import com.hyzeria.nucleus.menu.buttons.BackButton;
-import com.hyzeria.nucleus.util.ItemBuilder;
+
+
+import rip.mine.spartan.menu.Button;
+import rip.mine.spartan.menu.Menu;
+import rip.mine.spartan.menu.buttons.BackButton;
+import rip.mine.spartan.util.ItemBuilder;
 import org.apache.commons.lang.StringUtils;
 import org.bukkit.ChatColor;
 import org.bukkit.Material;

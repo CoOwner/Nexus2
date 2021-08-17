@@ -2,9 +2,7 @@ package com.hyzeria.hub.manager;
 
 import com.google.common.collect.Maps;
 import com.hyzeria.hub.Hub;
-import com.hyzeria.nucleus.util.ItemBuilder;
-import com.hyzeria.nucleus.util.PlayerUtils;
-import com.hyzeria.pivot.util.CC;
+import rip.mine.spartan.util.ItemBuilder;
 import org.bukkit.*;
 import org.bukkit.enchantments.Enchantment;
 import org.bukkit.entity.Arrow;
@@ -17,6 +15,7 @@ import org.bukkit.event.player.PlayerInteractEvent;
 import org.bukkit.event.player.PlayerQuitEvent;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.inventory.PlayerInventory;
+import rip.mine.spartan.util.PlayerUtils;
 
 import java.util.Map;
 import java.util.Optional;
@@ -82,23 +81,23 @@ public class ItemManager {
 
     private void setupItems() {
         this.personalSettingsItem = ItemBuilder.of(Material.DIODE)
-                .name("&ePlayer Settings &7(Right Click)")
+                .name("&6Personal Settings &7(Right Click)")
                 .build();
 
-        this.cosmeticsItem = ItemBuilder.of(Material.CHEST)
-                .name("&6Gadgets &7(Right Click)")
+        this.cosmeticsItem = ItemBuilder.of(Material.BEACON)
+                .name("&6Cosmetics &7(Right Click)")
                 .build();
 
-        this.serverNavigatorItem = ItemBuilder.of(Material.COMPASS)
-                .name("&aGame Selector &7(Right Click)")
+        this.serverNavigatorItem = ItemBuilder.of(Material.WATCH)
+                .name("&6Server Navigator &7(Right Click)")
                 .build();
 
         this.snowBallItem = ItemBuilder.of(Material.SNOW_BALL)
-                .name("&6Snowball &7(Right Click)")
+                .name("&6Snowball")
                 .build();
 
         this.bowItem = ItemBuilder.of(Material.BOW)
-                .name("&6Bow Teleporter &7(Left Click to return)")
+                .name("&6Bow")
                 .enchant(Enchantment.ARROW_INFINITE, 1)
                 .setUnbreakable(true)
                 .build(); // infinity 1
@@ -106,18 +105,18 @@ public class ItemManager {
         this.arrowItem = new ItemStack(Material.ARROW);
 
         this.playerVisibilityAllItem = ItemBuilder.of(Material.INK_SACK)
-                .name("&fPlayer Visiblity &7(&aEnabled&7)")
+                .name("&6Visibility: &aAll &7(Right Click)")
                 .data(DyeColor.LIME.getDyeData())
                 .build();
 
         this.playerVisibilityDonatorsItem = ItemBuilder.of(Material.INK_SACK)
-                .name("&fPlayer Visiblity &7(&dDonators&7)")
+                .name("&6Visibility: &dDonators &7(Right Click)")
                 .data(DyeColor.PINK.getDyeData())
                 .build();
 
         this.playerVisibilityOffItem = ItemBuilder.of(Material.INK_SACK)
-                .name("&fPlayer Visiblity &7(&cDisabled&7)")
-                .data(DyeColor.RED.getDyeData())
+                .name("&6Visibility: &cNobody &7(Right Click)")
+                .data(DyeColor.GRAY.getDyeData())
                 .build();
     }
 
@@ -132,7 +131,6 @@ public class ItemManager {
                 player.playSound(player.getLocation(), Sound.NOTE_STICKS, 1f, 1f);
             } else {
                 player.sendMessage(ChatColor.GOLD + "Switched to bow teleporter.");
-                player.sendMessage(ChatColor.GRAY + "To return to snowball puncher, shift and left-click");
 
                 player.getInventory().setItem(7, this.bowItem);
                 player.getInventory().setItem(9, this.arrowItem);
@@ -144,7 +142,6 @@ public class ItemManager {
         this.itemJobs.put(this.bowItem.getItemMeta().getDisplayName(), (player, event) -> {
             if(event.getAction() == Action.LEFT_CLICK_AIR || event.getAction() == Action.LEFT_CLICK_BLOCK) {
                 player.sendMessage(ChatColor.GOLD + "Switched back to snowball.");
-                player.sendMessage(ChatColor.GRAY + "To return to Bow teleporter, shift and left-click");
                 player.getInventory().setItem(7, this.snowBallItem);
                 player.getInventory().setItem(9, null);
                 player.updateInventory();
@@ -154,13 +151,7 @@ public class ItemManager {
         });
 
         this.itemJobs.put(this.playerVisibilityAllItem.getItemMeta().getDisplayName(), (player, event) -> {
-            if (player.hasPermission("hub.donators") || player.hasMetadata("PRIME")) {
-                player.sendMessage(CC.translate("&ePlayer visibility is now set to &ddonators only"));
-            } else {
-                player.sendMessage(CC.translate("&ePlayer visibility is now set to &ddonators only"));
-                player.sendMessage(CC.translate("&cTo be able to turn off everyone, you must have a donator rank."));
-                player.sendMessage(CC.translate("&c&lINFO: &7Visit our store at: &dshop.hyzeria.com"));
-            }
+            player.sendMessage(ChatColor.AQUA + "Visibility changed to \"Donators only\"!");
             player.getInventory().setItem(8, this.playerVisibilityDonatorsItem);
             player.updateInventory();
 
@@ -173,13 +164,13 @@ public class ItemManager {
                 this.visibilityModes.put(player.getUniqueId(), 2);
                 this.handleVisibilityLogic(player, null);
 
-                player.sendMessage(CC.translate("&cPlayer visibility is now disabled."));
+                player.sendMessage(ChatColor.GRAY + "Visibility changed to \"Off\"!");
                 player.getInventory().setItem(8, this.playerVisibilityOffItem);
             } else {
                 this.visibilityModes.remove(player.getUniqueId());
                 this.handleVisibilityLogic(player, null);
 
-                player.sendMessage(CC.translate("&aPlayer visibility is now enabled."));
+                player.sendMessage(ChatColor.GREEN + "Visibility changed to \"All\"!");
                 player.getInventory().setItem(8, this.playerVisibilityAllItem);
             }
 
@@ -190,7 +181,7 @@ public class ItemManager {
             this.visibilityModes.remove(player.getUniqueId());
             this.handleVisibilityLogic(player, null);
 
-            player.sendMessage(CC.translate("&aPlayer visibility is now enabled."));
+            player.sendMessage(ChatColor.GREEN + "Visibility changed to \"All\"!");
             player.getInventory().setItem(8, this.playerVisibilityAllItem);
             player.updateInventory();
         });

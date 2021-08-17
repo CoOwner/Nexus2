@@ -1,7 +1,7 @@
 package com.hyzeria.hub.cosmetics.armor;
 
 import com.hyzeria.hub.util.GameProfileUtil;
-import com.hyzeria.nucleus.util.ItemBuilder;
+import rip.mine.spartan.util.ItemBuilder;
 import lombok.Getter;
 import org.bukkit.Color;
 import org.bukkit.Material;

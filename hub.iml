@@ -20,19 +20,12 @@
         <SOURCES />
       </library>
     </orderEntry>
+    <orderEntry type="library" scope="PROVIDED" name="Maven: rip.mine:spartan:1.0-SNAPSHOT" level="project" />
+    <orderEntry type="library" scope="PROVIDED" name="Maven: rip.mine:falcon:1.0" level="project" />
     <orderEntry type="module-library">
-      <library name="Maven: com.hyzeria:nucleus:1.0-SNAPSHOT">
+      <library name="Maven: net.hylist:spigot-server:1.7.10-R0.1-SNAPSHOT">
         <CLASSES>
-          <root url="jar://$MODULE_DIR$/libs/nucleus-1.0-SNAPSHOT.jar!/" />
-        </CLASSES>
-        <JAVADOC />
-        <SOURCES />
-      </library>
-    </orderEntry>
-    <orderEntry type="module-library">
-      <library name="Maven: com.hyzeria.pivot:Pivot:1.0-SNAPSHOT">
-        <CLASSES>
-          <root url="jar://$MODULE_DIR$/libs/Pivot-1.0-SNAPSHOT.jar!/" />
+          <root url="jar://$MODULE_DIR$/../Falcon/lib/mspigot.jar!/" />
         </CLASSES>
         <JAVADOC />
         <SOURCES />

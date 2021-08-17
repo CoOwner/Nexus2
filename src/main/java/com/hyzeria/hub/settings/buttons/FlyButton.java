@@ -1,10 +1,7 @@
 package com.hyzeria.hub.settings.buttons;
 
 import com.google.common.collect.ImmutableList;
-import com.hyzeria.nucleus.menu.Button;
-import com.hyzeria.pivot.PivotConstants;
-import com.hyzeria.pivot.util.CC;
-import org.bukkit.ChatColor;
+import rip.mine.spartan.menu.Button;
 import org.bukkit.Material;
 import org.bukkit.entity.Player;
 import org.bukkit.event.inventory.ClickType;
@@ -15,16 +12,17 @@ public class FlyButton extends Button {
 
     @Override
     public String getName(Player player) {
-        return CC.translate("&a&lFly Ability");
+        return "&6&lFly Ability";
     }
 
     @Override
     public List<String> getDescription(Player player) {
         return ImmutableList.of(
-                ChatColor.GRAY + PivotConstants.MENU_BAR,
-                ChatColor.YELLOW + "Enables/Disables the",
-                ChatColor.YELLOW + "ability to fly",
-                ChatColor.GRAY + PivotConstants.MENU_BAR
+                "",
+                "&7Some description",
+                "&7BlA BLA",
+                "",
+                "&6Status: &aEnabled&7/&cDisabled"
         );
     }
 
@@ -35,9 +33,6 @@ public class FlyButton extends Button {
 
     @Override
     public void clicked(Player player, int slot, ClickType clickType) {
-
-        if (player.hasPermission("donator")) {
-            player.setAllowFlight(!player.getAllowFlight());
-        }
+        // some code for fly
     }
 }

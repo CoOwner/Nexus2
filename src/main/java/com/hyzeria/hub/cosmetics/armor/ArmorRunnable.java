@@ -2,7 +2,7 @@ package com.hyzeria.hub.cosmetics.armor;
 
 import com.hyzeria.hub.Hub;
 import com.hyzeria.hub.cosmetics.CosmeticPlayer;
-import com.hyzeria.nucleus.util.ItemBuilder;
+import rip.mine.spartan.util.ItemBuilder;
 import org.bukkit.Color;
 import org.bukkit.enchantments.Enchantment;
 import org.bukkit.inventory.ItemStack;

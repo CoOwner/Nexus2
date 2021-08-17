@@ -3,32 +3,34 @@ package com.hyzeria.hub.cosmetics.particle;
 import com.hyzeria.hub.cosmetics.particle.format.ParticleFormat;
 import com.hyzeria.hub.util.ParticleEffect;
 import lombok.Getter;
-import org.bukkit.DyeColor;
 import org.bukkit.Material;
 import org.bukkit.inventory.ItemStack;
-import org.bukkit.material.Dye;
-import org.bukkit.potion.PotionType;
 
 import java.util.Arrays;
 
 @Getter
 public enum ParticleType {
 
-    LOVE("Love Particle", ParticleEffect.HEART, new ItemStack(Material.RED_ROSE)),
-    BROKEN_HEART("Heart Broken Particle", ParticleEffect.VILLAGER_ANGRY, new ItemStack(Material.DEAD_BUSH)),
-    NOTE("Music Particle", ParticleEffect.NOTE, new ItemStack(Material.RECORD_9)),
-    REDSTONE("Redstone Particle", ParticleEffect.REDSTONE, new ItemStack(Material.REDSTONE), ParticleFormat.CHROMA),
-    CHROMA("Chroma Particle", ParticleEffect.REDSTONE, new ItemStack(Material.GLOWSTONE), ParticleFormat.CHROMA),
-    HAPPY_VILLAGER("Crits Particle", ParticleEffect.VILLAGER_HAPPY, new ItemStack(Material.PUMPKIN_SEEDS)),
-    SPARK("Spark Particle", ParticleEffect.FIREWORKS_SPARK, new ItemStack(Material.NETHER_STAR)),
-    WITCH_SPELL("Witch Spell Particle", ParticleEffect.SPELL_WITCH, new ItemStack(Material.INK_SACK, DyeColor.PINK.getDyeData())),
-    INSTANT_SPELL("Instant Spell Particle", ParticleEffect.SPELL_INSTANT, new ItemStack(Material.SUGAR)),
-    SPELL("Spell Particle", ParticleEffect.SPELL, new ItemStack(Material.POTION, PotionType.SPEED.getDamageValue())),
-    CLOUD_PARTICLE("Cloud Particle", ParticleEffect.CLOUD, new ItemStack(Material.INK_SACK, DyeColor.WHITE.getDyeData())),
-    WATER_PARTICLE("Drip Water Particle", ParticleEffect.DRIP_WATER, new ItemStack(Material.WATER_BUCKET)),
-    DripLAVA_PARTICLE("Drip Lava Particle", ParticleEffect.DRIP_LAVA, new ItemStack(Material.LAVA_BUCKET)),
-    FLAME_PARTICLE("Flame Particle", ParticleEffect.FLAME, new ItemStack(Material.BLAZE_POWDER));
-
+    WATER_SPLASH("Water Splash", ParticleEffect.WATER_SPLASH, new ItemStack(Material.WATER_BUCKET)),
+    ANGRY_VILLAGER("Angry Villager", ParticleEffect.VILLAGER_ANGRY, new ItemStack(Material.APPLE)),
+    HAPPY_VILLAGER("Happy Villager", ParticleEffect.VILLAGER_HAPPY, new ItemStack(Material.APPLE)),
+    HEART("Heart", ParticleEffect.HEART, new ItemStack(Material.APPLE)),
+    FLAME("Flame", ParticleEffect.FLAME, new ItemStack(Material.APPLE)),
+    DRIP_LAVA("Drip Lava", ParticleEffect.DRIP_LAVA, new ItemStack(Material.APPLE)),
+    PORTAL("Portal", ParticleEffect.PORTAL, new ItemStack(Material.APPLE)),
+    SNOWBALL("Snowball", ParticleEffect.SNOWBALL, new ItemStack(Material.APPLE)),
+    REDSTONE("Redstone", ParticleEffect.REDSTONE, new ItemStack(Material.APPLE), ParticleFormat.CHROMA),
+    SLIME("Slime", ParticleEffect.SLIME, new ItemStack(Material.APPLE)),
+    SMOKE("Smoke", ParticleEffect.SMOKE_NORMAL, new ItemStack(Material.APPLE)),
+    SPARK("Spark", ParticleEffect.FIREWORKS_SPARK, new ItemStack(Material.APPLE)),
+    EXPLOSION("Explosion", ParticleEffect.EXPLOSION_NORMAL, new ItemStack(Material.APPLE)),
+    LARGE_EXPLOSION("Large Explosion", ParticleEffect.EXPLOSION_LARGE, new ItemStack(Material.APPLE)),
+    FOOTSTEP("Footstep", ParticleEffect.FOOTSTEP, new ItemStack(Material.APPLE)),
+    CLOUD("Cloud", ParticleEffect.CLOUD, new ItemStack(Material.APPLE)),
+    ENCHANT("Enchant", ParticleEffect.ENCHANTMENT_TABLE, new ItemStack(Material.APPLE)),
+    SPELL("Spell", ParticleEffect.SPELL_WITCH, new ItemStack(Material.APPLE)),
+    AURA("Aura", ParticleEffect.TOWN_AURA, new ItemStack(Material.APPLE)),
+    NOTE("Note", ParticleEffect.NOTE, new ItemStack(Material.APPLE));
 
     private final String name;
     private final ParticleEffect effect;

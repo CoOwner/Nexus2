@@ -1,8 +1,8 @@
 package com.hyzeria.hub.command;
 
 import com.hyzeria.hub.settings.SettingsMenu;
-import com.hyzeria.nucleus.command.Command;
 import org.bukkit.entity.Player;
+import rip.mine.spartan.command.Command;
 
 public class SettingsCommand {
 

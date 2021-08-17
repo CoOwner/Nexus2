@@ -4,9 +4,10 @@ import com.google.common.collect.Maps;
 import com.hyzeria.hub.settings.buttons.FlyButton;
 import com.hyzeria.hub.settings.buttons.PrivateMessagesButton;
 import com.hyzeria.hub.settings.buttons.PrivateSoundsButton;
-import com.hyzeria.nucleus.menu.Button;
-import com.hyzeria.nucleus.menu.Menu;
+import rip.mine.spartan.menu.Button;
+
 import org.bukkit.entity.Player;
+import rip.mine.spartan.menu.Menu;
 
 import java.util.Map;
 

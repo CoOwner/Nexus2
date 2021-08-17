@@ -5,14 +5,14 @@ import com.google.common.collect.Maps;
 import com.hyzeria.hub.Hub;
 import com.hyzeria.hub.cosmetics.CosmeticPlayer;
 import com.hyzeria.hub.cosmetics.armor.ArmorOutfit;
-import com.hyzeria.nucleus.menu.Button;
-import com.hyzeria.nucleus.menu.pagination.PaginatedMenu;
-import com.hyzeria.nucleus.util.ItemBuilder;
 import org.bukkit.ChatColor;
 import org.bukkit.Material;
 import org.bukkit.entity.Player;
 import org.bukkit.event.inventory.ClickType;
 import org.bukkit.inventory.ItemStack;
+import rip.mine.spartan.menu.Button;
+import rip.mine.spartan.menu.pagination.PaginatedMenu;
+import rip.mine.spartan.util.ItemBuilder;
 
 import java.util.List;
 import java.util.Map;
