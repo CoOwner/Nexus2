@@ -30,7 +30,6 @@ public abstract class Pet {
         livingEntity.setMetadata("pet_name", new FixedMetadataValue(Hub.getInstance(), this.name));
 
         PlayerData data = PlayerData.getByUuid(player.getUniqueId());
-
         livingEntity.setCustomName(data.getRankName() + CC.RESET + "'s " + WordUtils.capitalizeFully(entityType.name().replaceAll("_", " ").toLowerCase()));
         livingEntity.setCustomNameVisible(true);
 

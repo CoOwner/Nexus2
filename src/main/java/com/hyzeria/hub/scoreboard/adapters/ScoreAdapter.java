@@ -9,6 +9,8 @@ import rip.mine.spartan.scoreboard.ScoreFunction;
 import rip.mine.spartan.util.LinkedList;
 
 import java.text.DecimalFormat;
+import java.text.SimpleDateFormat;
+import java.util.Date;
 import java.util.Iterator;
 import java.util.Map;
 import java.util.function.BiConsumer;
@@ -19,15 +21,20 @@ import java.util.function.BiConsumer;
 public class ScoreAdapter implements BiConsumer<Player, LinkedList<String>> {
     @Override
     public void accept(Player player, LinkedList<String> lines) {
-        lines.add("§7§m--------------------");
-        lines.add("§6Players");
-        lines.add("&f" + Hub.getInstance().getGlobalCount() + "§7/500");
-        lines.add("§d");
+        SimpleDateFormat formatter = new SimpleDateFormat("MM/dd/yyyy HH:mm:ss");
+        Date date = new Date();
+
         PlayerData data = PlayerData.getByUuid(player.getUniqueId());
-        lines.add("§6Rank§7: " + (data != null ? data.getRankName() : "§aDefault"));
-        lines.add("§4");
-        lines.add("§7§iwww.mine.rip");
-        lines.add("§1§7§m--------------------");
+        lines.add("&a&b&7&m------------------");
+        lines.add("&7" + formatter.format(date));
+        lines.add("");
+        lines.add("&ePlayers: &b" + Hub.getInstance().getGlobalCount() + "/500");
+        lines.add("");
+        lines.add("&dYou:");
+        lines.add(" &eRank: " + (data != null ? data.getRank().getColor() + data.getRank().name() : "Member"));
+        lines.add("");
+        lines.add("&7mine.rip");
+        lines.add("&e&b&7&m------------------");
         return;
     }
 }

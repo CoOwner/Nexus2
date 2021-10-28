@@ -34,10 +34,10 @@ public class PlayerListener implements Listener {
 
     private static final String[] JOIN_MESSAGE = {
             "&7&m" + StringUtils.repeat("-", 25),
-            "       &fWelcome to &6&lHyzeria Network",
+            "       &fWelcome to &6&lMineRIP Network",
             "       &7Enjoy your stay!",
             "",
-            "   &7Join our discord & stay updated @ &fhyzeria.com/discord",
+            "   &7Join our discord & stay updated @ &fmine.rip/discord",
             "",
             "       &eWesbite &7| &eStore &7| &eTwitter",
             "&7&m" + StringUtils.repeat("-", 25)
