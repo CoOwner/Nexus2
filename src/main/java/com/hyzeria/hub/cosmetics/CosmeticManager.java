@@ -28,8 +28,10 @@ public class CosmeticManager {
     private final MongoCollection<Document> cosmeticsCollection;
 
 
-    MongoClient mongoClient = new MongoClient();
+    MongoClient mongoClient = new MongoClient(new MongoClientURI("mongodb://45.41.241.70:27017"));
     MongoDatabase database = mongoClient.getDatabase("Nexus");
+
+
 
     public CosmeticManager(Hub plugin) {
         this.cosmeticPlayerMap = Maps.newHashMap();
@@ -50,6 +52,15 @@ public class CosmeticManager {
 
         this.cosmeticPlayerMap.putIfAbsent(uuid, cosmeticPlayer);
     }
+
+//    public CosmeticManager() {
+//        final long milli = System.currentTimeMillis();
+//
+//
+//        final long finalMilli = System.currentTimeMillis() - milli;
+//
+//        System.out.println("[Mongo] Initialized Mongo in " + finalMilli + "ms!");
+//    }
 
     public CosmeticPlayer removeData(Player player) {
         return this.cosmeticPlayerMap.remove(player.getUniqueId());
