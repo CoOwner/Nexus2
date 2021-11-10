@@ -2,24 +2,52 @@ package com.hyzeria.hub;
 
 import com.google.common.io.ByteArrayDataInput;
 import com.google.common.io.ByteStreams;
+import com.hyzeria.hub.cache.PlayerCache;
 import com.hyzeria.hub.cosmetics.CosmeticManager;
 import com.hyzeria.hub.cosmetics.pet.PetManager;
 import com.hyzeria.hub.listener.PlayerListener;
 import com.hyzeria.hub.manager.ItemManager;
 import com.hyzeria.hub.manager.ServerSelectorManager;
+import com.hyzeria.hub.player.impl.PersistentNexusPlayer;
 import com.hyzeria.hub.scoreboard.HubScoreboardConfiguration;
+import com.hyzeria.hub.handler.StorageHandler;
 import com.hyzeria.hub.scoreboard.adapters.ScoreAdapter;
+import com.hyzeria.hub.util.builder.ItemBuilder;
+import com.hyzeria.hub.util.external.Button;
+import com.mongodb.client.model.Filters;
 import lombok.Getter;
+import me.lucko.helper.Events;
 import org.bukkit.entity.Entity;
 import org.bukkit.entity.Player;
+import org.bukkit.event.player.AsyncPlayerPreLoginEvent;
 import org.bukkit.plugin.java.JavaPlugin;
 import org.bukkit.plugin.messaging.PluginMessageListener;
 import rip.mine.spartan.command.FrozenCommandHandler;
 import rip.mine.spartan.scoreboard.FrozenScoreboardHandler;
 import rip.mine.spartan.scoreboard.ScoreboardConfiguration;
+import com.hyzeria.hub.cache.impl.BasicPlayerCache;
+import lombok.Getter;
+import lombok.Setter;
+import me.lucko.helper.Events;
+import org.bson.Document;
+import org.bukkit.Bukkit;
+import org.bukkit.Material;
+import org.bukkit.entity.Player;
+import org.bukkit.event.player.AsyncPlayerPreLoginEvent;
+import org.bukkit.event.player.PlayerQuitEvent;
+import org.bukkit.inventory.ItemStack;
+import org.bukkit.plugin.java.JavaPlugin;
+
+import java.util.*;
+import java.util.concurrent.CompletableFuture;
+
 
 @Getter
 public class Hub extends JavaPlugin implements PluginMessageListener {
+
+    public static final Button GLASS = new ItemBuilder(Material.STAINED_GLASS_PANE, 15)
+            .setDisplayName(" ")
+            .toButton();
 
     @Getter
     private static Hub instance;
@@ -27,8 +55,9 @@ public class Hub extends JavaPlugin implements PluginMessageListener {
     private ItemManager itemManager;
     private ServerSelectorManager serverSelectorManager;
     private PetManager petManager;
+    private StorageHandler storageHandler;
     private CosmeticManager cosmeticManager;
-
+    private final PlayerCache<PersistentNexusPlayer> persistentPlayerCache = new BasicPlayerCache<>();
     private int globalCount;
 
     @Override
@@ -39,6 +68,7 @@ public class Hub extends JavaPlugin implements PluginMessageListener {
         this.itemManager = new ItemManager(this);
         this.petManager = new PetManager(this);
         this.cosmeticManager = new CosmeticManager(this);
+        this.storageHandler = new StorageHandler();
 
         this.getServer().getPluginManager().registerEvents(new PlayerListener(this), this);
 
@@ -53,6 +83,33 @@ public class Hub extends JavaPlugin implements PluginMessageListener {
         this.getServer().getMessenger().registerIncomingPluginChannel(this, "BungeeCord", this);
 
         FrozenScoreboardHandler.setConfiguration(HubScoreboardConfiguration.create());
+    }
+
+    private void setupListeners() {
+        Events.subscribe(AsyncPlayerPreLoginEvent.class).handler(event -> {
+            final PersistentNexusPlayer player = new PersistentNexusPlayer(
+                    event.getName(),
+                    event.getUniqueId()
+            );
+
+            final CompletableFuture<Document> completableFuture = CompletableFuture.supplyAsync(() ->
+                    this.storageHandler.getPlayerCollection().find(Filters.eq("uuid", event.getUniqueId().toString())).first()
+            );
+
+            player.load(completableFuture);
+
+            this.persistentPlayerCache.getPlayerTypeMap().put(event.getUniqueId(), player);
+        });
+
+        Events.subscribe(PlayerQuitEvent.class).handler(playerQuitEvent -> {
+            final PersistentNexusPlayer player = this.persistentPlayerCache.getByPlayer(playerQuitEvent.getPlayer());
+
+            if (player != null) {
+                player.save();
+
+                this.persistentPlayerCache.getPlayerTypeMap().remove(player.getUniqueId());
+            }
+        });
     }
 
     @Override

@@ -29,10 +29,18 @@
 
     <dependencies>
         <dependency>
+            <groupId>com.github.cryptomorin</groupId>
+            <artifactId>XSeries</artifactId>
+            <version>1.0-SNAPSHOT</version>
+            <scope>system</scope>
+            <systemPath>${pom.basedir}/libs/XSeries-8.1.0.jar</systemPath>
+        </dependency>
+        <dependency>
             <groupId>org.spigotmc</groupId>
             <artifactId>spigot-api</artifactId>
             <version>1.8.8-R0.1-SNAPSHOT</version>
-            <scope>provided</scope>
+            <scope>system</scope>
+            <systemPath>${pom.basedir}/libs/LightSpigot.jar</systemPath>
         </dependency>
         <dependency>
             <groupId>org.projectlombok</groupId>
@@ -47,7 +55,18 @@
             <scope>system</scope>
             <systemPath>${pom.basedir}/libs/Spartan.jar</systemPath>
         </dependency>
-
+        <dependency>
+            <groupId>xyz.xenondevs</groupId>
+            <artifactId>particle</artifactId>
+            <version>1.6.4</version>
+        </dependency>
+        <dependency>
+            <groupId>me.lucko.helper</groupId>
+            <artifactId>helper</artifactId>
+            <version>1.0-SNAPSHOT</version>
+            <scope>system</scope>
+            <systemPath>${pom.basedir}/libs/helper.jar</systemPath>
+        </dependency>
         <dependency>
             <groupId>rip.mine</groupId>
             <artifactId>pivot</artifactId>

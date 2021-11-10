@@ -4,6 +4,7 @@ import com.google.common.collect.Lists;
 import com.hyzeria.hub.Hub;
 import com.hyzeria.hub.cosmetics.CosmeticPlayer;
 import lombok.RequiredArgsConstructor;
+import me.lucko.helper.Schedulers;
 import org.apache.commons.lang.StringUtils;
 import org.bukkit.ChatColor;
 import org.bukkit.GameMode;
@@ -24,6 +25,8 @@ import org.bukkit.event.entity.FoodLevelChangeEvent;
 import org.bukkit.event.player.*;
 import org.bukkit.event.weather.ThunderChangeEvent;
 import org.bukkit.event.weather.WeatherChangeEvent;
+import com.hyzeria.hub.menu.RuleAgreementMenu;
+import com.hyzeria.hub.player.impl.PersistentNexusPlayer;
 
 import java.util.Arrays;
 import java.util.List;
@@ -55,6 +58,25 @@ public class PlayerListener implements Listener {
     @EventHandler
     public void onPlayerJoin(PlayerJoinEvent event) {
         Player player = event.getPlayer();
+        event.setJoinMessage(null);
+
+        player.getInventory().clear();
+
+        player.setHealth(20);
+        player.setFoodLevel(20);
+        player.setGameMode(GameMode.ADVENTURE);
+
+        player.setWalkSpeed(0.4F);
+
+//        final PersistentNexusPlayer nexusPlayer = this.plugin.getPersistentPlayerCache().getByPlayer(player);
+//
+//        if (!nexusPlayer.isRuleAgreed()) {
+//            Schedulers.sync().runLater(() -> {
+//                new RuleAgreementMenu(this.plugin).openMenu(player);
+//            }, 1L);
+//        }
+
+
 
         Arrays.stream(JOIN_MESSAGE)
                 .map(msg -> ChatColor.translateAlternateColorCodes('&', msg))
@@ -170,6 +192,25 @@ public class PlayerListener implements Listener {
         if(event.toThunderState()) {
             event.setCancelled(true);
         }
+    }
+    @EventHandler
+    public void onHunger(FoodLevelChangeEvent event) {
+        event.setCancelled(true);
+    }
+
+    @EventHandler
+    public void onWeather(WeatherChangeEvent event) {
+        event.setCancelled(true);
+    }
+
+    @EventHandler
+    public void onDrop(PlayerDropItemEvent event) {
+        event.setCancelled(true);
+    }
+
+    @EventHandler
+    public void onPickup(PlayerPickupItemEvent event) {
+        event.setCancelled(true);
     }
 
     @EventHandler

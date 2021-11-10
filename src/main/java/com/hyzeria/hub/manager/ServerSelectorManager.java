@@ -171,7 +171,7 @@ public class ServerSelectorManager {
                     "&7&m-----------------------------------"
             ));
             this.inventory.setItem(40, this.getServerItem(
-                    "Soup", "SoupPvP", Material.FISHING_ROD, 0,
+                    "SoupPvP", "SoupPvP", Material.FISHING_ROD, 0,
                     "&8Minigame",
                     "&7&m-----------------------------------",
                     "&7Soup allows you to apply",
