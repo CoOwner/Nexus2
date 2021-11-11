@@ -6,10 +6,7 @@ import com.hyzeria.hub.cosmetics.CosmeticPlayer;
 import lombok.RequiredArgsConstructor;
 import me.lucko.helper.Schedulers;
 import org.apache.commons.lang.StringUtils;
-import org.bukkit.ChatColor;
-import org.bukkit.GameMode;
-import org.bukkit.Sound;
-import org.bukkit.World;
+import org.bukkit.*;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.EventPriority;
@@ -58,10 +55,11 @@ public class PlayerListener implements Listener {
     @EventHandler
     public void onPlayerJoin(PlayerJoinEvent event) {
         Player player = event.getPlayer();
+
         event.setJoinMessage(null);
 
         player.getInventory().clear();
-
+        player.setPlayerWeather(WeatherType.DOWNFALL); //for snow
         player.setHealth(20);
         player.setFoodLevel(20);
         player.setGameMode(GameMode.ADVENTURE);
@@ -180,28 +178,28 @@ public class PlayerListener implements Listener {
         }
     }
 
-    @EventHandler
-    public void onWeatherChange(WeatherChangeEvent event) {
-        if(event.toWeatherState()) {
-            event.setCancelled(true);
-        }
-    }
-
-    @EventHandler
-    public void onThunderChange(ThunderChangeEvent event) {
-        if(event.toThunderState()) {
-            event.setCancelled(true);
-        }
-    }
+//    @EventHandler
+//    public void onWeatherChange(WeatherChangeEvent event) {
+//        if(event.toWeatherState()) {
+//            event.setCancelled(true);
+//        }
+//    }
+//
+//    @EventHandler
+//    public void onThunderChange(ThunderChangeEvent event) {
+//        if(event.toThunderState()) {
+//            event.setCancelled(true);
+//        }
+//    }
     @EventHandler
     public void onHunger(FoodLevelChangeEvent event) {
         event.setCancelled(true);
     }
 
-    @EventHandler
-    public void onWeather(WeatherChangeEvent event) {
-        event.setCancelled(true);
-    }
+//    @EventHandler
+//    public void onWeather(WeatherChangeEvent event) {
+//        event.setCancelled(true);
+//    }
 
     @EventHandler
     public void onDrop(PlayerDropItemEvent event) {

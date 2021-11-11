@@ -1,6 +1,7 @@
-name: Hub
+name: Nexus
 version: 1.0
 author: VISUAL_
+contributor: Bunni
 main: com.hyzeria.hub.Hub
 description: A simple hub plugin
 depend: [Spartan, Pivot, Portal]
