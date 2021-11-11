@@ -4,38 +4,19 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f1033641-5c34-4b4a-94e3-8b26094b7923" name="Changes" comment="new utilities thanks growly">
-      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hub.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/libs/XSeries-8.1.0.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/libs/helper.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/HubConstants.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/cache/PlayerCache.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/cache/impl/BasicPlayerCache.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/handler/StorageHandler.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/menu/RuleAgreementMenu.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/model/PersistentModel.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/player/NexusPlayer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/player/impl/PersistentNexusPlayer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/util/builder/ItemBuilder.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/util/external/Button.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/util/external/Menu.java" afterDir="false" />
+    <list default="true" id="f1033641-5c34-4b4a-94e3-8b26094b7923" name="Changes" comment="scoreboard update">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/scoreboard/adapters/BannedScore.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/dependency-reduced-pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/dependency-reduced-pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/Hub.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/Hub.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/cosmetics/CosmeticManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/cosmetics/CosmeticManager.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/listener/PlayerListener.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/listener/PlayerListener.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/manager/ServerSelectorManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/manager/ServerSelectorManager.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/Hub.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/Hub.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/CosmeticManager.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/CosmeticManager.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/ParticleType.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/ParticleType.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/listener/PlayerListener.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/listener/PlayerListener.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/manager/ServerSelectorManager.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/manager/ServerSelectorManager.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/manager/ItemManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/manager/ItemManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/scoreboard/HubScoreboardConfiguration.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/scoreboard/HubScoreboardConfiguration.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/scoreboard/MultiPlexingScoreGetter.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/scoreboard/MultiPlexingScoreGetter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/scoreboard/adapters/ScoreAdapter.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/scoreboard/adapters/ScoreAdapter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/manager/ItemManager.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/manager/ItemManager.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/scoreboard/HubScoreboardConfiguration.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/scoreboard/HubScoreboardConfiguration.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/scoreboard/MultiPlexingScoreGetter.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/scoreboard/MultiPlexingScoreGetter.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/scoreboard/adapters/ScoreAdapter.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/scoreboard/adapters/ScoreAdapter.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/hub-1.0-SNAPSHOT.jar" beforeDir="false" afterPath="$PROJECT_DIR$/target/hub-1.0-SNAPSHOT.jar" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/maven-archiver/pom.properties" beforeDir="false" afterPath="$PROJECT_DIR$/target/maven-archiver/pom.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/original-hub-1.0-SNAPSHOT.jar" beforeDir="false" afterPath="$PROJECT_DIR$/target/original-hub-1.0-SNAPSHOT.jar" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -52,6 +33,14 @@
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitSEFilterConfiguration">
+    <file-type-list>
+      <filtered-out-file-type name="LOCAL_BRANCH" />
+      <filtered-out-file-type name="REMOTE_BRANCH" />
+      <filtered-out-file-type name="TAG" />
+      <filtered-out-file-type name="COMMIT_BY_MESSAGE" />
+    </file-type-list>
   </component>
   <component name="ProjectId" id="209B5PvCv3iFAAHQgmjdUb9GQGz" />
   <component name="ProjectLevelVcsManager">
@@ -150,7 +139,14 @@
       <option name="project" value="LOCAL" />
       <updated>1636508895991</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="Stuff">
+      <created>1636523271053</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1636523271053</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -173,6 +169,8 @@
     <MESSAGE value="new events for stuff" />
     <MESSAGE value="ok" />
     <MESSAGE value="new utilities thanks growly" />
-    <option name="LAST_COMMIT_MESSAGE" value="new utilities thanks growly" />
+    <MESSAGE value="Stuff" />
+    <MESSAGE value="scoreboard update" />
+    <option name="LAST_COMMIT_MESSAGE" value="scoreboard update" />
   </component>
 </project>

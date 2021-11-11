@@ -2,9 +2,16 @@ package com.hyzeria.hub.scoreboard.adapters;
 
 
 import com.hyzeria.hub.Hub;
+import me.joeleoli.portal.shared.queue.Queue;
 import org.bukkit.ChatColor;
 import org.bukkit.entity.Player;
+import rip.mine.pivot.Pivot;
+import rip.mine.pivot.cosmetics.booster.BoosterType;
 import rip.mine.pivot.player.PlayerData;
+import rip.mine.pivot.player.grant.Grant;
+import rip.mine.pivot.util.CC;
+import rip.mine.pivot.util.StringUtil;
+import rip.mine.pivot.util.TimeUtil;
 import rip.mine.spartan.scoreboard.ScoreFunction;
 import rip.mine.spartan.util.LinkedList;
 
@@ -15,24 +22,44 @@ import java.util.Iterator;
 import java.util.Map;
 import java.util.function.BiConsumer;
 
-/**
- * Created by DaddyDombo daddydombo@gmail.com on 9/18/2020.
- */
+
 public class ScoreAdapter implements BiConsumer<Player, LinkedList<String>> {
     @Override
     public void accept(Player player, LinkedList<String> lines) {
-        SimpleDateFormat formatter = new SimpleDateFormat("MM/dd/yyyy HH:mm:ss");
+        SimpleDateFormat formatter = new SimpleDateFormat("&8MM/dd/yyyy &7HH:mm:ss");
         Date date = new Date();
-
+        
         PlayerData data = PlayerData.getByUuid(player.getUniqueId());
+        final Queue queue = Queue.getByPlayer(player.getUniqueId());
+        
         lines.add("&a&b&7&m------------------");
         lines.add("&7" + formatter.format(date));
         lines.add("");
-        lines.add("&ePlayers: &b" + Hub.getInstance().getGlobalCount() + "/500");
+        lines.add("&ePlayers: &b" + Hub.getInstance().getGlobalCount() + "&e/&b2,021");
         lines.add("");
         lines.add("&dYou:");
-        lines.add(" &eRank: " + (data != null ? data.getRank().getColor() + data.getRank().name() : "Member"));
+        if(Pivot.INSTANCE.getDisguiseManager().isDisguised(player.getUniqueId())) {
+            lines.add(" &a&lDISGUISED &7(" +
+                    data.getDisguiseRank().getColor() + data.getDisguiseName() /*+ " - " + data.getDisplayRank()*/ + "&7)");
+        }
+        lines.add(" &eRank: " + (data != null ? data.getDisplayRank().getColor() + data.getDisplayRank().getName() : "User"));
+        if (!data.getGrant().isPermanent()) {
+            lines.add(CC.GRAY + "(" + data.getGrant().getNiceDuration() + ")");
+        }
+        lines.add(" &6Coins: &f" + (data.getCoins()) + " &e⛃");
+
+//        if (data.getPlaytimeGlobal() >= 10) { //preventing some weird bug just IN CASE to a new player :D
+//            lines.add(" &9Playtime: &7(Global)");
+//            lines.add(CC.RESET + StringUtil.getSexyTime((data.getPlaytimeGlobal())));
+//        }
+
         lines.add("");
+        if (queue != null) {
+            lines.add(CC.B_GOLD + "Queued for:");
+            lines.add(CC.PINK + queue.getServerData().getName());
+            lines.add(CC.YELLOW + "Position: §f#" + queue.getPosition(player.getUniqueId()) + " of " + queue.getPlayers().size());
+            lines.add("  ");
+        }
         lines.add("&7mine.rip");
         lines.add("&e&b&7&m------------------");
         return;

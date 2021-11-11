@@ -162,7 +162,7 @@ public class ItemManager {
             } else {
                 player.sendMessage(CC.translate("&ePlayer visibility is now set to &ddonators only"));
                 player.sendMessage(CC.translate("&cTo be able to turn off everyone, you must have a donator rank."));
-                player.sendMessage(CC.translate("&c&lINFO: &7Visit our store at: &dshop.hyzeria.com"));
+                player.sendMessage(CC.translate("&c&lINFO: &7Visit our store at: &dshop.mine.rip"));
             }
             player.getInventory().setItem(8, this.playerVisibilityDonatorsItem);
             player.updateInventory();
