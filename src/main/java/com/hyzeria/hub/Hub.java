@@ -11,7 +11,7 @@ import com.hyzeria.hub.manager.ServerSelectorManager;
 import com.hyzeria.hub.player.impl.PersistentNexusPlayer;
 import com.hyzeria.hub.scoreboard.HubScoreboardConfiguration;
 import com.hyzeria.hub.handler.StorageHandler;
-import com.hyzeria.hub.scoreboard.adapters.ScoreAdapter;
+import com.hyzeria.hub.tab.TabProvider;
 import com.hyzeria.hub.util.builder.ItemBuilder;
 import com.hyzeria.hub.util.external.Button;
 import com.mongodb.client.model.Filters;
@@ -24,21 +24,12 @@ import org.bukkit.plugin.java.JavaPlugin;
 import org.bukkit.plugin.messaging.PluginMessageListener;
 import rip.mine.spartan.command.FrozenCommandHandler;
 import rip.mine.spartan.scoreboard.FrozenScoreboardHandler;
-import rip.mine.spartan.scoreboard.ScoreboardConfiguration;
 import com.hyzeria.hub.cache.impl.BasicPlayerCache;
-import lombok.Getter;
-import lombok.Setter;
-import me.lucko.helper.Events;
 import org.bson.Document;
-import org.bukkit.Bukkit;
 import org.bukkit.Material;
-import org.bukkit.entity.Player;
-import org.bukkit.event.player.AsyncPlayerPreLoginEvent;
 import org.bukkit.event.player.PlayerQuitEvent;
-import org.bukkit.inventory.ItemStack;
-import org.bukkit.plugin.java.JavaPlugin;
+import rip.mine.spartan.tab.FrozenTabHandler;
 
-import java.util.*;
 import java.util.concurrent.CompletableFuture;
 
 
@@ -60,6 +51,7 @@ public class Hub extends JavaPlugin implements PluginMessageListener {
     private final PlayerCache<PersistentNexusPlayer> persistentPlayerCache = new BasicPlayerCache<>();
     private int globalCount;
 
+
     @Override
     public void onEnable() {
         instance = this;
@@ -71,6 +63,7 @@ public class Hub extends JavaPlugin implements PluginMessageListener {
         this.storageHandler = new StorageHandler();
 
         this.getServer().getPluginManager().registerEvents(new PlayerListener(this), this);
+        FrozenTabHandler.setLayoutProvider(new TabProvider());
 
 //        ImmutableList.of(
 //                SettingsCommand.class,
@@ -78,6 +71,8 @@ public class Hub extends JavaPlugin implements PluginMessageListener {
 //        ).forEach(Spartan.getInstance().getCommandHandler()::registerClass);
 
         FrozenCommandHandler.registerAll(this);
+
+
 
         this.getServer().getMessenger().registerOutgoingPluginChannel(this, "BungeeCord");
         this.getServer().getMessenger().registerIncomingPluginChannel(this, "BungeeCord", this);

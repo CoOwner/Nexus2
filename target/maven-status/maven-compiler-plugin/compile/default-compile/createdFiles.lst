@@ -1,4 +1,5 @@
 com\hyzeria\hub\util\ParticleEffect$NoteColor.class
+com\hyzeria\hub\scoreboard\adapters\BannedScore.class
 com\hyzeria\hub\Hub.class
 com\hyzeria\hub\HubConstants.class
 com\hyzeria\hub\util\ParticleEffect$BlockData.class
@@ -69,6 +70,7 @@ com\hyzeria\hub\cosmetics\armor\menu\ArmorsMenu.class
 com\hyzeria\hub\cache\PlayerCache.class
 com\hyzeria\hub\util\ConnectionBuilder.class
 com\hyzeria\hub\cosmetics\particle\menu\ParticleMenu.class
+com\hyzeria\hub\tab\TabProvider.class
 com\hyzeria\hub\util\ParticleEffect$ParticleColor.class
 com\hyzeria\hub\util\MathL.class
 com\hyzeria\hub\util\ParticleEffect$ItemData.class

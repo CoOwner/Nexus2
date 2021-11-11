@@ -1,5 +1,6 @@
 C:\Users\chaot\OneDrive\Desktop\Nexus-main\src\main\java\com\hyzeria\hub\cosmetics\particle\format\ParticleFormat.java
 C:\Users\chaot\OneDrive\Desktop\Nexus-main\src\main\java\com\hyzeria\hub\player\impl\PersistentNexusPlayer.java
+C:\Users\chaot\OneDrive\Desktop\Nexus-main\src\main\java\com\hyzeria\hub\scoreboard\adapters\BannedScore.java
 C:\Users\chaot\OneDrive\Desktop\Nexus-main\src\main\java\com\hyzeria\hub\cosmetics\armor\ArmorOutfit.java
 C:\Users\chaot\OneDrive\Desktop\Nexus-main\src\main\java\com\hyzeria\hub\listener\PlayerListener.java
 C:\Users\chaot\OneDrive\Desktop\Nexus-main\src\main\java\com\hyzeria\hub\cosmetics\armor\menu\ArmorMenu.java
@@ -50,6 +51,7 @@ C:\Users\chaot\OneDrive\Desktop\Nexus-main\src\main\java\com\hyzeria\hub\util\bu
 C:\Users\chaot\OneDrive\Desktop\Nexus-main\src\main\java\com\hyzeria\hub\cosmetics\armor\menu\ArmorsMenu.java
 C:\Users\chaot\OneDrive\Desktop\Nexus-main\src\main\java\com\hyzeria\hub\util\external\Menu.java
 C:\Users\chaot\OneDrive\Desktop\Nexus-main\src\main\java\com\hyzeria\hub\handler\StorageHandler.java
+C:\Users\chaot\OneDrive\Desktop\Nexus-main\src\main\java\com\hyzeria\hub\tab\TabProvider.java
 C:\Users\chaot\OneDrive\Desktop\Nexus-main\src\main\java\com\hyzeria\hub\command\CosmeticsCommand.java
 C:\Users\chaot\OneDrive\Desktop\Nexus-main\src\main\java\com\hyzeria\hub\cosmetics\armor\ArmorRunnable.java
 C:\Users\chaot\OneDrive\Desktop\Nexus-main\src\main\java\com\hyzeria\hub\util\Color.java
