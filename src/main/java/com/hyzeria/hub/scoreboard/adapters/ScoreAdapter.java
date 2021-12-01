@@ -2,13 +2,13 @@ package com.hyzeria.hub.scoreboard.adapters;
 
 
 import com.hyzeria.hub.Hub;
-import me.joeleoli.portal.shared.queue.Queue;
 import org.bukkit.ChatColor;
 import org.bukkit.entity.Player;
 import rip.mine.pivot.Pivot;
 import rip.mine.pivot.cosmetics.booster.BoosterType;
 import rip.mine.pivot.player.PlayerData;
 import rip.mine.pivot.player.grant.Grant;
+import rip.mine.pivot.server.queue.Queue;
 import rip.mine.pivot.util.CC;
 import rip.mine.pivot.util.StringUtil;
 import rip.mine.pivot.util.TimeUtil;
@@ -30,7 +30,8 @@ public class ScoreAdapter implements BiConsumer<Player, LinkedList<String>> {
         Date date = new Date();
         
         PlayerData data = PlayerData.getByUuid(player.getUniqueId());
-        final Queue queue = Queue.getByPlayer(player.getUniqueId());
+        final Queue queue = Queue.getByName(String.valueOf(player.getUniqueId()));
+//                getByPlayer(player.getUniqueId());
         
         lines.add("&a&b&7&m------------------");
         lines.add("&7" + formatter.format(date));
@@ -56,7 +57,9 @@ public class ScoreAdapter implements BiConsumer<Player, LinkedList<String>> {
         lines.add("");
         if (queue != null) {
             lines.add(CC.B_GOLD + "Queued for:");
-            lines.add(CC.PINK + queue.getServerData().getName());
+            lines.add(CC.PINK + queue.getName()
+//                    getServerData().getName()
+            );
             lines.add(CC.YELLOW + "Position: §f#" + queue.getPosition(player.getUniqueId()) + " of " + queue.getPlayers().size());
             lines.add("  ");
         }

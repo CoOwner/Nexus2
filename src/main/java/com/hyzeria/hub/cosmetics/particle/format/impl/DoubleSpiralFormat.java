@@ -42,7 +42,6 @@ public class DoubleSpiralFormat extends ParticleFormatType {
                 Location location = player.getLocation().clone().add(0, 1, 0);
 
                 List<Location> particles = Lists.newLinkedList();
-
                 double ring1 = Math.PI / (this.maxStep / 2D) * this.step;
                 double ring2 = Math.PI / (this.maxStep / 2D) * (((this.step + this.maxStep / 2D) % this.maxStep));
 

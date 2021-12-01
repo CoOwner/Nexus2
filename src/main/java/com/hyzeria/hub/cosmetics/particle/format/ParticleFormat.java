@@ -14,6 +14,7 @@ public enum ParticleFormat {
     SPIRAL("Spiral"),
     DOUBLE_SPIRAL("Double Spiral"),
     HALO("Halo"),
+    WINGS("Angel Wings"),
     CHROMA("Chroma");
 
     private final String name;

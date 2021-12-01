@@ -36,6 +36,7 @@ com\hyzeria\hub\util\external\Menu.class
 com\hyzeria\hub\cosmetics\particle\format\ParticleFormat.class
 com\hyzeria\hub\util\ParticleEffect$ParticleVersionException.class
 com\hyzeria\hub\scoreboard\HubScoreboardConfiguration.class
+com\hyzeria\hub\scoreboard\HubScoreboardConfiguration$1.class
 com\hyzeria\hub\manager\ServerSelectorManager$1.class
 com\hyzeria\hub\cosmetics\armor\menu\ArmorMenu$2.class
 com\hyzeria\hub\cosmetics\particle\format\impl\DoubleSpiralFormat.class
@@ -53,6 +54,7 @@ com\hyzeria\hub\cosmetics\CosmeticsMenu$2.class
 com\hyzeria\hub\cosmetics\pet\menu\PetMenu$1.class
 com\hyzeria\hub\settings\buttons\FlyButton.class
 com\hyzeria\hub\util\builder\ItemBuilder$1.class
+com\hyzeria\hub\cosmetics\particle\format\impl\WingsFormat.class
 com\hyzeria\hub\util\builder\ItemBuilder.class
 com\hyzeria\hub\util\ParticleEffect$ParticlePacket.class
 com\hyzeria\hub\player\impl\PersistentNexusPlayer.class
@@ -79,6 +81,7 @@ com\hyzeria\hub\cosmetics\particle\format\impl\SpiralFormat$1.class
 com\hyzeria\hub\util\builder\ItemBuilder$3.class
 com\hyzeria\hub\menu\RuleAgreementMenu.class
 com\hyzeria\hub\util\external\Button.class
+com\hyzeria\hub\listener\ClientListener.class
 com\hyzeria\hub\util\ParticleEffect$ParticlePacket$PacketSendingException.class
 com\hyzeria\hub\command\RegisterCommand.class
 com\hyzeria\hub\util\UUIDFetcher.class

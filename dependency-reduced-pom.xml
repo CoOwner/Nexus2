@@ -40,6 +40,10 @@
   </build>
   <repositories>
     <repository>
+      <id>mavenCentral</id>
+      <url>https://repo1.maven.org/maven2/</url>
+    </repository>
+    <repository>
       <id>jitpack.io</id>
       <url>https://jitpack.io</url>
     </repository>
@@ -62,6 +66,13 @@
       <artifactId>lombok</artifactId>
       <version>1.18.20</version>
       <scope>provided</scope>
+    </dependency>
+    <dependency>
+      <groupId>com.lunarclinet</groupId>
+      <artifactId>LunarAPI</artifactId>
+      <version>1.0-SNAPSHOT</version>
+      <scope>system</scope>
+      <systemPath>${pom.basedir}/libs/LAPI.jar</systemPath>
     </dependency>
     <dependency>
       <groupId>com.github.cryptomorin</groupId>
@@ -97,13 +108,6 @@
       <version>1.0</version>
       <scope>system</scope>
       <systemPath>${pom.basedir}/libs/Pivot.jar</systemPath>
-    </dependency>
-    <dependency>
-      <groupId>com.hyzeria.portal</groupId>
-      <artifactId>bukkit</artifactId>
-      <version>1.0-SNAPSHOT</version>
-      <scope>system</scope>
-      <systemPath>${project.basedir}/libs/portal-bukkit.jar</systemPath>
     </dependency>
   </dependencies>
 </project>

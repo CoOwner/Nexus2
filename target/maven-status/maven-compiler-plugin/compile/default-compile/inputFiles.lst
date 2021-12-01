@@ -17,6 +17,7 @@ C:\Users\chaot\OneDrive\Desktop\Nexus-main\src\main\java\com\hyzeria\hub\cosmeti
 C:\Users\chaot\OneDrive\Desktop\Nexus-main\src\main\java\com\hyzeria\hub\scoreboard\adapters\ScoreAdapter.java
 C:\Users\chaot\OneDrive\Desktop\Nexus-main\src\main\java\com\hyzeria\hub\command\SettingsCommand.java
 C:\Users\chaot\OneDrive\Desktop\Nexus-main\src\main\java\com\hyzeria\hub\cosmetics\CosmeticsMenu.java
+C:\Users\chaot\OneDrive\Desktop\Nexus-main\src\main\java\com\hyzeria\hub\listener\ClientListener.java
 C:\Users\chaot\OneDrive\Desktop\Nexus-main\src\main\java\com\hyzeria\hub\util\UUIDFetcher.java
 C:\Users\chaot\OneDrive\Desktop\Nexus-main\src\main\java\com\hyzeria\hub\manager\ItemManager.java
 C:\Users\chaot\OneDrive\Desktop\Nexus-main\src\main\java\com\hyzeria\hub\settings\buttons\PrivateMessagesButton.java
@@ -37,6 +38,7 @@ C:\Users\chaot\OneDrive\Desktop\Nexus-main\src\main\java\com\hyzeria\hub\cosmeti
 C:\Users\chaot\OneDrive\Desktop\Nexus-main\src\main\java\com\hyzeria\hub\cosmetics\armor\ArmorPart.java
 C:\Users\chaot\OneDrive\Desktop\Nexus-main\src\main\java\com\hyzeria\hub\Hub.java
 C:\Users\chaot\OneDrive\Desktop\Nexus-main\src\main\java\com\hyzeria\hub\util\GameProfileUtil.java
+C:\Users\chaot\OneDrive\Desktop\Nexus-main\src\main\java\com\hyzeria\hub\cosmetics\particle\format\impl\WingsFormat.java
 C:\Users\chaot\OneDrive\Desktop\Nexus-main\src\main\java\com\hyzeria\hub\cache\impl\BasicPlayerCache.java
 C:\Users\chaot\OneDrive\Desktop\Nexus-main\src\main\java\com\hyzeria\hub\cosmetics\particle\format\impl\ChromaFormat.java
 C:\Users\chaot\OneDrive\Desktop\Nexus-main\src\main\java\com\hyzeria\hub\model\PersistentModel.java

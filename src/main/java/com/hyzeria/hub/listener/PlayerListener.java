@@ -212,6 +212,13 @@ public class PlayerListener implements Listener {
     }
 
     @EventHandler
+    public void onplayer(AsyncPlayerChatEvent e) {
+        Player player = e.getPlayer();
+            e.setCancelled(true);
+            player.sendMessage(ChatColor.RED + "You cant talk in hub!");
+    }
+
+    @EventHandler
     public void onFoodLevelChange(FoodLevelChangeEvent event) {
         event.setCancelled(true);
     }
