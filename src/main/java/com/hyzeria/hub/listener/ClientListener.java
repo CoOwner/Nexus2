@@ -48,10 +48,8 @@ public class ClientListener implements Listener {
 
     @EventHandler
     public void onJoin(PlayerJoinEvent event) {
-        //Chat Clear on Join
-        for (int lines = 0; lines < 250; lines++) {
-            event.getPlayer().sendMessage("  ");
-        }
+
+
         Player player = event.getPlayer();
         Bukkit.getServer().getScheduler().runTaskLater(Hub.getInstance(), () -> {
             this.updateNameTag(player);

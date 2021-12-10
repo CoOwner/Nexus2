@@ -64,6 +64,11 @@ public class PlayerListener implements Listener {
 
     @EventHandler
     public void onPlayerJoin(PlayerJoinEvent event) {
+        //Chat Clear on Join
+        for (int lines = 0; lines < 250; lines++) {
+            event.getPlayer().sendMessage("  ");
+        }
+
         Player player = event.getPlayer();
 
         event.setJoinMessage(null);
@@ -90,7 +95,11 @@ public class PlayerListener implements Listener {
                 .map(msg -> ChatColor.translateAlternateColorCodes('&', msg))
                 .forEach(player::sendMessage);
 
-//        player.playSound(player.getLocation(), Sound.CLICK, 1F, 1F);
+        player.playSound(player.getLocation(), Sound.LEVEL_UP, 1F, 1F);
+
+        player.sendMessage(ChatColor.DARK_RED + ChatColor.BOLD.toString() + "VATIC" + ChatColor.GRAY + " ➜ " + ChatColor.YELLOW + "Anything that may give you an" +
+                    " Unfair Advantage over other players is not tolerated on our server. This includes autoclickers, Minimaps and any other cheats. You have been warned.");
+
 
         World world = this.plugin.getServer().getWorlds().get(0);
         if(world != null && world.getSpawnLocation() != null) {

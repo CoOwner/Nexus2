@@ -26,7 +26,7 @@ import java.util.function.BiConsumer;
 public class ScoreAdapter implements BiConsumer<Player, LinkedList<String>> {
     @Override
     public void accept(Player player, LinkedList<String> lines) {
-        SimpleDateFormat formatter = new SimpleDateFormat("&8MM/dd/yyyy &7HH:mm:ss");
+        SimpleDateFormat formatter = new SimpleDateFormat("&8MM/dd/yyyy &7HH:mm");
         Date date = new Date();
         
         PlayerData data = PlayerData.getByUuid(player.getUniqueId());
