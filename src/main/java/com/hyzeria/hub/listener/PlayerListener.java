@@ -24,6 +24,11 @@ import org.bukkit.event.weather.ThunderChangeEvent;
 import org.bukkit.event.weather.WeatherChangeEvent;
 import com.hyzeria.hub.menu.RuleAgreementMenu;
 import com.hyzeria.hub.player.impl.PersistentNexusPlayer;
+import rip.mine.pivot.PivotConstants;
+import rip.mine.pivot.util.CC;
+import rip.mine.pivot.util.Clickable;
+import rip.mine.pivot.util.ServerUtil;
+import rip.mine.pivot.util.StringUtil;
 
 import java.util.Arrays;
 import java.util.List;
@@ -32,15 +37,20 @@ import java.util.UUID;
 @RequiredArgsConstructor
 public class PlayerListener implements Listener {
 
+
+
     private static final String[] JOIN_MESSAGE = {
-            "&7&m" + StringUtils.repeat("-", 25),
-            "       &fWelcome to &6&lMineRIP Network",
-            "       &7Enjoy your stay!",
+            "&7&m" + StringUtils.repeat("-", 38),
+            "&fWelcome to &6&lMineRIP&f!",
+            "&7Enjoy your stay!",
             "",
-            "   &7Join our discord & stay updated @ &fmine.rip/discord",
+            "&a■ Store: &f" + StringUtil.STORE_LINK,
+            "&d■ Website: &f" + StringUtil.WEBSITE,
+            "&9■ Discord: &f" + StringUtil.DISCORD,
+            "&b■ Twitter: &f" + StringUtil.TWITTER,
             "",
-            "       &eWesbite &7| &eStore &7| &eTwitter",
-            "&7&m" + StringUtils.repeat("-", 25)
+            "&7&oUse the compass to navigate around.",
+            "&7&m" + StringUtils.repeat("-", 38)
     };
 
     private final Hub plugin;
@@ -80,13 +90,11 @@ public class PlayerListener implements Listener {
                 .map(msg -> ChatColor.translateAlternateColorCodes('&', msg))
                 .forEach(player::sendMessage);
 
-        player.playSound(player.getLocation(), Sound.CLICK, 1F, 1F);
+//        player.playSound(player.getLocation(), Sound.CLICK, 1F, 1F);
 
         World world = this.plugin.getServer().getWorlds().get(0);
         if(world != null && world.getSpawnLocation() != null) {
-            player.teleport(world.getSpawnLocation());
-        } else if(player.isOp()) {
-            player.sendMessage(ChatColor.RED + "Please set a spawn location by typing \"/setworldspawn\"!");
+            player.teleport(player.getWorld().getSpawnLocation());
         }
 
         this.plugin.getItemManager().handleJoin(player);
@@ -152,28 +160,28 @@ public class PlayerListener implements Listener {
 
     @EventHandler
     public void onBlockBreak(BlockBreakEvent event) {
-        if(!event.getPlayer().hasPermission("hub.build")) {
+        if(!event.getPlayer().hasMetadata("build") && event.getPlayer().getGameMode() != (GameMode.CREATIVE)) {
             event.setCancelled(true);
         }
     }
 
     @EventHandler
     public void onBlockPlace(BlockPlaceEvent event) {
-        if(!event.getPlayer().hasPermission("hub.build")) {
+        if(!event.getPlayer().hasMetadata("build") && event.getPlayer().getGameMode() != (GameMode.CREATIVE)) {
             event.setCancelled(true);
         }
     }
 
     @EventHandler
     public void onPlayerBucketEmpty(PlayerBucketEmptyEvent event) {
-        if(!event.getPlayer().hasPermission("hub.build")) {
+        if(!event.getPlayer().hasMetadata("build") && event.getPlayer().getGameMode() != (GameMode.CREATIVE)) {
             event.setCancelled(true);
         }
     }
 
     @EventHandler
     public void onPlayerBucketFill(PlayerBucketFillEvent event) {
-        if(!event.getPlayer().hasPermission("hub.build")) {
+        if(!event.getPlayer().hasMetadata("build") && event.getPlayer().getGameMode() != (GameMode.CREATIVE)) {
             event.setCancelled(true);
         }
     }
@@ -203,20 +211,24 @@ public class PlayerListener implements Listener {
 
     @EventHandler
     public void onDrop(PlayerDropItemEvent event) {
-        event.setCancelled(true);
+        if(!event.getPlayer().hasMetadata("build") && event.getPlayer().getGameMode() != (GameMode.CREATIVE)) {
+            event.setCancelled(true);
+        }
     }
 
     @EventHandler
     public void onPickup(PlayerPickupItemEvent event) {
-        event.setCancelled(true);
+        if(!event.getPlayer().hasMetadata("build") && event.getPlayer().getGameMode() != (GameMode.CREATIVE)) {
+            event.setCancelled(true);
+        }
     }
 
-    @EventHandler
-    public void onplayer(AsyncPlayerChatEvent e) {
-        Player player = e.getPlayer();
-            e.setCancelled(true);
-            player.sendMessage(ChatColor.RED + "You cant talk in hub!");
-    }
+//    @EventHandler
+//    public void onplayer(AsyncPlayerChatEvent e) {
+//        Player player = e.getPlayer();
+//            e.setCancelled(true);
+//            player.sendMessage(ChatColor.RED + "You cant talk in hub!");
+//    }
 
     @EventHandler
     public void onFoodLevelChange(FoodLevelChangeEvent event) {
@@ -238,9 +250,13 @@ public class PlayerListener implements Listener {
         event.setCancelled(true);
     }
 
+
+
     @EventHandler
     public void onPlayerDropItem(PlayerDropItemEvent event) {
-        event.setCancelled(true);
+        if(!event.getPlayer().hasMetadata("build") && event.getPlayer().getGameMode() != (GameMode.CREATIVE)) {
+            event.setCancelled(true);
+        }
     }
 
     @EventHandler

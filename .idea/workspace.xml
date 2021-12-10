@@ -4,36 +4,18 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f1033641-5c34-4b4a-94e3-8b26094b7923" name="Changes" comment="snow :D">
-      <change afterPath="$PROJECT_DIR$/libs/LAPI.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/libs/assemble-1.0-20200919.140449-1.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/cosmetics/particle/format/impl/WingsFormat.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/listener/ClientListener.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/jarRepositories.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+    <list default="true" id="f1033641-5c34-4b4a-94e3-8b26094b7923" name="Changes" comment="Changed to VISUAL_'s queue system and remove Portal">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/dependency-reduced-pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/dependency-reduced-pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/libs/portal-bukkit.jar" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/Hub.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/Hub.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/cosmetics/particle/format/ParticleFormat.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/cosmetics/particle/format/ParticleFormat.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/cosmetics/particle/format/impl/DoubleSpiralFormat.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/cosmetics/particle/format/impl/DoubleSpiralFormat.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/listener/PlayerListener.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/listener/PlayerListener.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/manager/ServerSelectorManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/manager/ServerSelectorManager.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/scoreboard/HubScoreboardConfiguration.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/scoreboard/HubScoreboardConfiguration.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/scoreboard/adapters/BannedScore.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/scoreboard/adapters/BannedScore.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/scoreboard/adapters/ScoreAdapter.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/scoreboard/adapters/ScoreAdapter.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/plugin.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/plugin.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/Hub.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/Hub.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/format/ParticleFormat.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/format/ParticleFormat.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/format/impl/DoubleSpiralFormat$1.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/format/impl/DoubleSpiralFormat$1.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/format/impl/DoubleSpiralFormat.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/format/impl/DoubleSpiralFormat.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/listener/PlayerListener.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/listener/PlayerListener.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/manager/ServerSelectorManager.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/manager/ServerSelectorManager.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/plugin.yml" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/plugin.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/scoreboard/HubScoreboardConfiguration.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/scoreboard/HubScoreboardConfiguration.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/scoreboard/adapters/ScoreAdapter.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/scoreboard/adapters/ScoreAdapter.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/hub-1.0-SNAPSHOT.jar" beforeDir="false" afterPath="$PROJECT_DIR$/target/hub-1.0-SNAPSHOT.jar" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/maven-archiver/pom.properties" beforeDir="false" afterPath="$PROJECT_DIR$/target/maven-archiver/pom.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/original-hub-1.0-SNAPSHOT.jar" beforeDir="false" afterPath="$PROJECT_DIR$/target/original-hub-1.0-SNAPSHOT.jar" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -73,9 +55,9 @@
     <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
     <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
     <property name="SHARE_PROJECT_CONFIGURATION_FILES" value="true" />
-    <property name="project.structure.last.edited" value="Project" />
-    <property name="project.structure.proportion" value="0.0" />
-    <property name="project.structure.side.proportion" value="0.0" />
+    <property name="project.structure.last.edited" value="Modules" />
+    <property name="project.structure.proportion" value="0.15820312" />
+    <property name="project.structure.side.proportion" value="0.34256056" />
   </component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
@@ -190,7 +172,14 @@
       <option name="project" value="LOCAL" />
       <updated>1636654023234</updated>
     </task>
-    <option name="localTasksCounter" value="9" />
+    <task id="LOCAL-00009" summary="Changed to VISUAL_'s queue system and remove Portal">
+      <created>1638326924838</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1638326924838</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -217,6 +206,7 @@
     <MESSAGE value="scoreboard update" />
     <MESSAGE value="added a tab might switch to NV6s tabapi later on" />
     <MESSAGE value="snow :D" />
-    <option name="LAST_COMMIT_MESSAGE" value="snow :D" />
+    <MESSAGE value="Changed to VISUAL_'s queue system and remove Portal" />
+    <option name="LAST_COMMIT_MESSAGE" value="Changed to VISUAL_'s queue system and remove Portal" />
   </component>
 </project>

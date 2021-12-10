@@ -32,7 +32,7 @@ public class ServerSelectorManager {
 
     public ServerSelectorManager(Hub plugin) {
         this.plugin = plugin;
-        this.inventory = plugin.getServer().createInventory(null, 27, "Game Modes");
+        this.inventory = plugin.getServer().createInventory(null, 54, "Game Modes");
         this.inventoryJobs = Maps.newHashMap();
 
         this.setupUpdater();
@@ -89,7 +89,7 @@ public class ServerSelectorManager {
                         "&7- Parties",
                         "&7&m-----------------------------------"
             ));
-            this.inventory.setItem(12, this.getServerItem(
+            this.inventory.setItem(40, this.getServerItem(
                     "Battlegrounds", "Battlegrounds", Material.DIAMOND_SWORD, 0,
                     "&8Competitive",
                     "&7&m-----------------------------------",
@@ -104,7 +104,7 @@ public class ServerSelectorManager {
                     "&7- FFA",
                     "&7&m-----------------------------------"
             ));
-            this.inventory.setItem(22, this.getServerItem(
+            this.inventory.setItem(11, this.getServerItem(
                     "UHC", "Fortresses", Material.GOLDEN_APPLE, 0,
                     "&8UHC",
                     "&7&m-----------------------------------",
@@ -139,39 +139,39 @@ public class ServerSelectorManager {
 //                        "&7- Parties",
 //                        "&7&m-----------------------------------"
 //            ));
-//            this.inventory.setItem(38, this.getServerItem(
-//                    "HardcoreGames-Lobby", "Hardcore Games", Material.APPLE, 0,
-//                        "&8Minigame",
-//                    "&7&m-----------------------------------",
-//                    "&7The Harcore Games is a brutal,",
-//                    "&7all-out battle to the death",
-//                    "&7Players spawn in the open countryside",
-//                    "&7with no equipment, except for simple kits.",
-//                    "&7Last man standing wins.",
-//                    "",
-//                    "&7Includes...",
-//                    "&7- Soup Healing",
-//                    "&7- mining",
-//                    "&7- various kits",
-//                    "&7&m-----------------------------------"
-//            ));
-//            this.inventory.setItem(39, this.getServerItem(
-//                    "Simulator-Lobby", "UHC Simulator", Material.FISHING_ROD, 0,
-//                    "&8Minigame",
-//                    "&7&m-----------------------------------",
-//                    "&7HCF without that much grind,",
-//                    "&7mine, sell, buy to instantly",
-//                    "&7battle your enemies!",
-//                    "",
-//                    "&7Includes...",
-//                    "&7- Koth",
-//                    "&7- achievements",
-//                    "&7- Parties",
-//                    "&7&m-----------------------------------"
-//            ));
-            this.inventory.setItem(14, this.getServerItem(
+            this.inventory.setItem(15, this.getServerItem(
+                    "HardcoreGames-Lobby", "Hardcore Games", Material.APPLE, 0,
+                        "&8Minigame",
+                    "&7&m-----------------------------------",
+                    "&7The Hardcore Games is a brutal,",
+                    "&7all-out battle to the death",
+                    "&7Players spawn in the open countryside",
+                    "&7with no equipment, except for simple kits.",
+                    "&7Last man standing wins.",
+                    "",
+                    "&7Includes...",
+                    "&7- Soup Healing",
+                    "&7- mining",
+                    "&7- various kits",
+                    "&7&m-----------------------------------"
+            ));
+            this.inventory.setItem(33, this.getServerItem(
+                    "Simulator-Lobby", "UHC Simulator", Material.FISHING_ROD, 0,
+                    "&8Minigame",
+                    "&7&m-----------------------------------",
+                    "&7HCF without that much grind,",
+                    "&7mine, sell, buy to instantly",
+                    "&7battle your enemies!",
+                    "",
+                    "&7Includes...",
+                    "&7- Koth",
+                    "&7- achievements",
+                    "&7- Parties",
+                    "&7&m-----------------------------------"
+            ));
+            this.inventory.setItem(22, this.getServerItem(
                     "SoupPvP", "Brawl", Material.MUSHROOM_SOUP, 0,
-                    "&8Soup based PvP",
+                    "&8Minigame",
                     "&7&m-----------------------------------",
                     "&7Soup allows you to apply",
                     "&7your techniques with the abilities and",
@@ -189,19 +189,19 @@ public class ServerSelectorManager {
 //                    "&8Minigame",
 //                    "&cError to read description"
 //            ));
-//            this.inventory.setItem(42, this.getServerItem(
-//                    "warfare-lobby", "Warfare", Material.FISHING_ROD, 0,
-//                    "&8Minigame",
-//                    "&7&m-----------------------------------",
-//                    "&7A skywars based gamemode exclusive",
-//                    "&7to Hyzeria for the first time",
-//                    "&7with UHC, PotPvP & traditional gamemodes",
-//                    "",
-//                    "&7Includes...",
-//                    "&7- Parties",
-//                    "&7- Ranked",
-//                    "&7&m-----------------------------------"
-//            ));
+            this.inventory.setItem(29, this.getServerItem(
+                    "warfare-lobby", "Warfare", Material.FISHING_ROD, 0,
+                    "&8Minigame",
+                    "&7&m-----------------------------------",
+                    "&7A skywars based gamemode exclusive",
+                    "&7to Hyzeria for the first time",
+                    "&7with UHC, PotPvP & traditional gamemodes",
+                    "",
+                    "&7Includes...",
+                    "&7- Parties",
+                    "&7- Ranked",
+                    "&7&m-----------------------------------"
+            ));
 //            this.inventory.setItem(43, this.getServerItem(
 //                    "eggwars-lobby", "Egg Wars", Material.FISHING_ROD, 0,
 //                    "&8Minigame",

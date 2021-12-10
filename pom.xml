@@ -54,12 +54,6 @@
             <systemPath>${pom.basedir}/libs/LightSpigot.jar</systemPath>
         </dependency>
         <dependency>
-            <groupId>com.github.NoSequel</groupId>
-            <artifactId>TabAPI</artifactId>
-            <version>cdcecf027a</version>
-            <scope>compile</scope>
-        </dependency>
-        <dependency>
             <groupId>org.projectlombok</groupId>
             <artifactId>lombok</artifactId>
             <version>1.18.20</version>
