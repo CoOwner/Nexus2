@@ -4,11 +4,15 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f1033641-5c34-4b4a-94e3-8b26094b7923" name="Changes" comment="Server Selector Update and New Listeners">
+    <list default="true" id="f1033641-5c34-4b4a-94e3-8b26094b7923" name="Changes" comment="updated depends in maven">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/listener/ClientListener.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/listener/ClientListener.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/cosmetics/armor/ArmorOutfit.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/cosmetics/armor/ArmorOutfit.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/cosmetics/armor/menu/ArmorMenu.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/cosmetics/armor/menu/ArmorMenu.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/cosmetics/particle/ParticleType.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/cosmetics/particle/ParticleType.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/cosmetics/particle/menu/ParticleMenu.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/cosmetics/particle/menu/ParticleMenu.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/cosmetics/pet/menu/PetMenu.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/cosmetics/pet/menu/PetMenu.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/listener/PlayerListener.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/listener/PlayerListener.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/scoreboard/adapters/ScoreAdapter.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/scoreboard/adapters/ScoreAdapter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/settings/SettingsMenu.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/settings/SettingsMenu.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/listener/PlayerListener.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/listener/PlayerListener.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/hub-1.0-SNAPSHOT.jar" beforeDir="false" afterPath="$PROJECT_DIR$/target/hub-1.0-SNAPSHOT.jar" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/maven-archiver/pom.properties" beforeDir="false" afterPath="$PROJECT_DIR$/target/maven-archiver/pom.properties" afterDir="false" />
@@ -182,7 +186,14 @@
       <option name="project" value="LOCAL" />
       <updated>1639152952263</updated>
     </task>
-    <option name="localTasksCounter" value="11" />
+    <task id="LOCAL-00011" summary="updated depends in maven">
+      <created>1639156169829</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1639156169829</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -211,6 +222,7 @@
     <MESSAGE value="snow :D" />
     <MESSAGE value="Changed to VISUAL_'s queue system and remove Portal" />
     <MESSAGE value="Server Selector Update and New Listeners" />
-    <option name="LAST_COMMIT_MESSAGE" value="Server Selector Update and New Listeners" />
+    <MESSAGE value="updated depends in maven" />
+    <option name="LAST_COMMIT_MESSAGE" value="updated depends in maven" />
   </component>
 </project>

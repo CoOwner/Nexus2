@@ -4,6 +4,7 @@ import com.google.common.collect.Maps;
 import com.hyzeria.hub.settings.buttons.FlyButton;
 import com.hyzeria.hub.settings.buttons.PrivateMessagesButton;
 import com.hyzeria.hub.settings.buttons.PrivateSoundsButton;
+import rip.mine.pivot.PivotConstants;
 import rip.mine.spartan.menu.Button;
 
 import org.bukkit.entity.Player;
@@ -15,7 +16,7 @@ public class SettingsMenu extends Menu {
 
     @Override
     public String getTitle(Player player) {
-        return "Personal Settings";
+        return "Personal " + PivotConstants.SPLITTER + " Settings";
     }
 
     @Override

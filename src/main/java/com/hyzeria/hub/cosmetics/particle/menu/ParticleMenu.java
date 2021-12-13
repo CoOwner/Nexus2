@@ -9,6 +9,7 @@ import com.hyzeria.hub.cosmetics.particle.format.ParticleFormat;
 import com.hyzeria.hub.cosmetics.particle.ParticleType;
 
 
+import rip.mine.pivot.PivotConstants;
 import rip.mine.spartan.menu.Button;
 import rip.mine.spartan.menu.Menu;
 import rip.mine.spartan.menu.buttons.BackButton;
@@ -27,7 +28,7 @@ public class ParticleMenu extends Menu {
 
     @Override
     public String getTitle(Player player) {
-        return "Particles";
+        return "Cosmetics " + PivotConstants.SPLITTER + " Particles";
     }
 
     @Override

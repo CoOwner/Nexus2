@@ -17,7 +17,17 @@ public enum ArmorOutfit {
     CHROMA("Chroma", Color.PURPLE, "outfits.chroma", true),
     DOG_SUIT("Dog", Color.fromRGB(201, 188, 169), "outfits.dog", false),
     HAMBURGER_SUIT("Hamburger", Color.fromRGB(243, 145, 44), "outfits.hamburger", false),
-    PENGUIN_SUIT("Penguin", Color.fromRGB(255, 217, 204), "outfits.penguin", false);
+    PENGUIN_SUIT("Penguin", Color.fromRGB(255, 217, 204), "outfits.penguin", false),
+    SQUIRREL_SUIT("Squirrel", Color.fromRGB(127, 116, 116), "outfits.squirrel", false),
+    NINJA_TURTLE_SUIT("Ninja Turtle RED", Color.fromRGB(206, 31, 31), "outfits.ninja", false),
+    NINJA_TURTLE_SUIT2("Ninja Turtle ORANGE", Color.fromRGB(183, 113, 6), "outfits.ninja", false),
+    NINJA_TURTLE_SUIT3("Ninja Turtle PURPLE", Color.fromRGB(161, 14, 225), "outfits.ninja", false),
+    NINJA_TURTLE_SUIT4("Ninja Turtle BLUE", Color.fromRGB(15, 93, 228), "outfits.ninja", false),
+    DEADPOOL_SUIT("Deadpool", Color.fromRGB(233, 14, 14), "outfits.deadpool", false),
+    PINK_PANTHER_SUIT("Pink Panther", Color.fromRGB(255, 0, 247), "outfits.pink_panther", false),
+    SPONGEBOB_SUIT("Spongebob", Color.fromRGB(205, 255, 0), "outfits.spongebob", false),
+    GARFIELD_SUIT("Garfield", Color.fromRGB(255, 179, 0), "outfits.garfield", false),
+    FROG("Frog", Color.fromRGB(8, 215, 8), "outfits.frog", false);
 
     public static final List<Color> CHROMA_COMBINATIONS = new ArrayList<>();
 
@@ -114,6 +124,96 @@ public enum ArmorOutfit {
             ArmorOutfit outfit = ArmorOutfit.PENGUIN_SUIT;
 
             outfit.parts[3] = GameProfileUtil.getHead("Penguin");
+            outfit.parts[2] = ItemBuilder.of(Material.LEATHER_CHESTPLATE).color(outfit.color).build();
+            outfit.parts[1] = ItemBuilder.of(Material.LEATHER_LEGGINGS).color(outfit.color).build();
+            outfit.parts[0] = ItemBuilder.of(Material.LEATHER_BOOTS).color(outfit.color).build();
+        };
+
+        ArmorOutfit.SQUIRREL_SUIT.runnable = () -> {
+            ArmorOutfit outfit = ArmorOutfit.SQUIRREL_SUIT;
+
+            outfit.parts[3] = GameProfileUtil.getHead("Charlie_Chipmunk");
+            outfit.parts[2] = ItemBuilder.of(Material.LEATHER_CHESTPLATE).color(outfit.color).build();
+            outfit.parts[1] = ItemBuilder.of(Material.LEATHER_LEGGINGS).color(outfit.color).build();
+            outfit.parts[0] = ItemBuilder.of(Material.LEATHER_BOOTS).color(outfit.color).build();
+        };
+
+        ArmorOutfit.NINJA_TURTLE_SUIT.runnable = () -> {
+            ArmorOutfit outfit = ArmorOutfit.NINJA_TURTLE_SUIT;
+
+            outfit.parts[3] = GameProfileUtil.getHead("MojangLang");
+            outfit.parts[2] = ItemBuilder.of(Material.LEATHER_CHESTPLATE).color(outfit.color).build();
+            outfit.parts[1] = ItemBuilder.of(Material.LEATHER_LEGGINGS).color(outfit.color).build();
+            outfit.parts[0] = ItemBuilder.of(Material.LEATHER_BOOTS).color(outfit.color).build();
+        };
+
+        ArmorOutfit.NINJA_TURTLE_SUIT2.runnable = () -> {
+            ArmorOutfit outfit = ArmorOutfit.NINJA_TURTLE_SUIT2;
+
+            outfit.parts[3] = GameProfileUtil.getHead("MojangLang");
+            outfit.parts[2] = ItemBuilder.of(Material.LEATHER_CHESTPLATE).color(outfit.color).build();
+            outfit.parts[1] = ItemBuilder.of(Material.LEATHER_LEGGINGS).color(outfit.color).build();
+            outfit.parts[0] = ItemBuilder.of(Material.LEATHER_BOOTS).color(outfit.color).build();
+        };
+
+        ArmorOutfit.NINJA_TURTLE_SUIT3.runnable = () -> {
+            ArmorOutfit outfit = ArmorOutfit.NINJA_TURTLE_SUIT3;
+
+            outfit.parts[3] = GameProfileUtil.getHead("MojangLang");
+            outfit.parts[2] = ItemBuilder.of(Material.LEATHER_CHESTPLATE).color(outfit.color).build();
+            outfit.parts[1] = ItemBuilder.of(Material.LEATHER_LEGGINGS).color(outfit.color).build();
+            outfit.parts[0] = ItemBuilder.of(Material.LEATHER_BOOTS).color(outfit.color).build();
+        };
+
+        ArmorOutfit.NINJA_TURTLE_SUIT4.runnable = () -> {
+            ArmorOutfit outfit = ArmorOutfit.NINJA_TURTLE_SUIT4;
+
+            outfit.parts[3] = GameProfileUtil.getHead("MojangLang");
+            outfit.parts[2] = ItemBuilder.of(Material.LEATHER_CHESTPLATE).color(outfit.color).build();
+            outfit.parts[1] = ItemBuilder.of(Material.LEATHER_LEGGINGS).color(outfit.color).build();
+            outfit.parts[0] = ItemBuilder.of(Material.LEATHER_BOOTS).color(outfit.color).build();
+        };
+
+        ArmorOutfit.DEADPOOL_SUIT.runnable = () -> {
+            ArmorOutfit outfit = ArmorOutfit.DEADPOOL_SUIT;
+
+            outfit.parts[3] = GameProfileUtil.getHead("Jblakeeeeeeeeee");
+            outfit.parts[2] = ItemBuilder.of(Material.LEATHER_CHESTPLATE).color(outfit.color).build();
+            outfit.parts[1] = ItemBuilder.of(Material.LEATHER_LEGGINGS).color(outfit.color).build();
+            outfit.parts[0] = ItemBuilder.of(Material.LEATHER_BOOTS).color(outfit.color).build();
+        };
+
+        ArmorOutfit.PINK_PANTHER_SUIT.runnable = () -> {
+            ArmorOutfit outfit = ArmorOutfit.PINK_PANTHER_SUIT;
+
+            outfit.parts[3] = GameProfileUtil.getHead("Dapexqk");
+            outfit.parts[2] = ItemBuilder.of(Material.LEATHER_CHESTPLATE).color(outfit.color).build();
+            outfit.parts[1] = ItemBuilder.of(Material.LEATHER_LEGGINGS).color(outfit.color).build();
+            outfit.parts[0] = ItemBuilder.of(Material.LEATHER_BOOTS).color(outfit.color).build();
+        };
+
+        ArmorOutfit.SPONGEBOB_SUIT.runnable = () -> {
+            ArmorOutfit outfit = ArmorOutfit.SPONGEBOB_SUIT;
+
+            outfit.parts[3] = GameProfileUtil.getHead("GrosNounours555");
+            outfit.parts[2] = ItemBuilder.of(Material.LEATHER_CHESTPLATE).color(outfit.color).build();
+            outfit.parts[1] = ItemBuilder.of(Material.LEATHER_LEGGINGS).color(outfit.color).build();
+            outfit.parts[0] = ItemBuilder.of(Material.LEATHER_BOOTS).color(outfit.color).build();
+        };
+
+        ArmorOutfit.GARFIELD_SUIT.runnable = () -> {
+            ArmorOutfit outfit = ArmorOutfit.GARFIELD_SUIT;
+
+            outfit.parts[3] = GameProfileUtil.getHead("MerakiisMagic");
+            outfit.parts[2] = ItemBuilder.of(Material.LEATHER_CHESTPLATE).color(outfit.color).build();
+            outfit.parts[1] = ItemBuilder.of(Material.LEATHER_LEGGINGS).color(outfit.color).build();
+            outfit.parts[0] = ItemBuilder.of(Material.LEATHER_BOOTS).color(outfit.color).build();
+        };
+
+        ArmorOutfit.FROG.runnable = () -> {
+            ArmorOutfit outfit = ArmorOutfit.FROG;
+
+            outfit.parts[3] = GameProfileUtil.getHead("vMario");
             outfit.parts[2] = ItemBuilder.of(Material.LEATHER_CHESTPLATE).color(outfit.color).build();
             outfit.parts[1] = ItemBuilder.of(Material.LEATHER_LEGGINGS).color(outfit.color).build();
             outfit.parts[0] = ItemBuilder.of(Material.LEATHER_BOOTS).color(outfit.color).build();

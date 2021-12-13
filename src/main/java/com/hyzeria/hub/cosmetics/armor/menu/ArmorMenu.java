@@ -14,6 +14,7 @@ import org.bukkit.enchantments.Enchantment;
 import org.bukkit.entity.Player;
 import org.bukkit.event.inventory.ClickType;
 import org.bukkit.inventory.ItemStack;
+import rip.mine.pivot.PivotConstants;
 import rip.mine.spartan.menu.Button;
 import rip.mine.spartan.menu.Menu;
 import rip.mine.spartan.util.ItemBuilder;
@@ -34,7 +35,7 @@ public class ArmorMenu extends Menu {
 
     @Override
     public String getTitle(Player player) {
-        return ChatColor.RED + "Armor Editor";
+        return "Cosmetics " + PivotConstants.SPLITTER + "Armor Editor";
     }
 
     @Override

@@ -6,6 +6,7 @@ import com.hyzeria.hub.Hub;
 import com.hyzeria.hub.cosmetics.CosmeticPlayer;
 import com.hyzeria.hub.cosmetics.CosmeticsMenu;
 import com.hyzeria.hub.cosmetics.pet.Pet;
+import rip.mine.pivot.PivotConstants;
 import rip.mine.spartan.menu.Button;
 import rip.mine.spartan.menu.Menu;
 import rip.mine.spartan.menu.buttons.BackButton;
@@ -23,7 +24,7 @@ public class PetMenu extends Menu {
 
     @Override
     public String getTitle(Player player) {
-        return "Pets";
+        return "Cosmetics " + PivotConstants.SPLITTER + " Pets";
     }
 
     @Override
