@@ -78,16 +78,16 @@ public class ServerSelectorManager {
             this.inventory.setItem(4, this.getServerItem(
                     "Bunkers", "Bunkers-Lobby", Material.GOLD_SWORD, 0,
                     "&8Competitive",
-                        "&7&m-----------------------------------",
-                        "&7HCF without that much grind,",
-                        "&7mine, sell, buy to instantly",
-                        "&7battle your enemies!",
-                        "",
-                        "&7Includes...",
-                        "&7- Koth",
-                        "&7- achievements",
-                        "&7- Parties",
-                        "&7&m-----------------------------------"
+                    "&7&m-----------------------------------",
+                    "&7HCF without that much grind,",
+                    "&7mine, sell, buy to instantly",
+                    "&7battle your enemies!",
+                    "",
+                    "&7Includes...",
+                    "&7- Koth",
+                    "&7- achievements",
+                    "&7- Parties",
+                    "&7&m-----------------------------------"
             ));
             this.inventory.setItem(40, this.getServerItem(
                     "Battlegrounds", "Battlegrounds", Material.DIAMOND_SWORD, 0,
@@ -141,7 +141,7 @@ public class ServerSelectorManager {
 //            ));
             this.inventory.setItem(15, this.getServerItem(
                     "HardcoreGames-Lobby", "Hardcore Games", Material.APPLE, 0,
-                        "&8Minigame",
+                    "&8Minigame",
                     "&7&m-----------------------------------",
                     "&7The Hardcore Games is a brutal,",
                     "&7all-out battle to the death",
@@ -256,7 +256,7 @@ public class ServerSelectorManager {
         if(
 //                serverData == null || !serverData.isOnline()
                 serverData == null || !serverData.isOnline()
-                ) {
+        ) {
             // offline
             type = Material.REDSTONE_BLOCK;
             durability = 0;

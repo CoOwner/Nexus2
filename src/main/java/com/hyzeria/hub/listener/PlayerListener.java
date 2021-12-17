@@ -91,9 +91,9 @@ public class PlayerListener implements Listener {
 
 
 
-        Arrays.stream(JOIN_MESSAGE)
-                .map(msg -> ChatColor.translateAlternateColorCodes('&', msg))
-                .forEach(player::sendMessage);
+//        Arrays.stream(JOIN_MESSAGE)
+//                .map(msg -> ChatColor.translateAlternateColorCodes('&', msg))
+//                .forEach(player::sendMessage);
 
 //        player.playSound(player.getLocation(), Sound.LEVEL_UP, 1F, 1F); //annoying if player joined.
 
