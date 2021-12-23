@@ -4,26 +4,109 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f1033641-5c34-4b4a-94e3-8b26094b7923" name="Changes" comment="changes">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/command/NexusCommand.java" afterDir="false" />
+    <list default="true" id="c20fd2a8-1152-4104-9346-fe7cbba6c7e5" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/Nexus-main.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/codeStyles/Project.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/codeStyles/Project.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/uiDesigner.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/Hub.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/Hub.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/command/RegisterCommand.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/command/RegisterCommand.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/cosmetics/CosmeticManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/cosmetics/CosmeticManager.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/cosmetics/CosmeticPlayer.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/cosmetics/CosmeticPlayer.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/listener/ClientListener.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/listener/ClientListener.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/listener/PlayerListener.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/listener/PlayerListener.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/player/NexusPlayer.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/player/NexusPlayer.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/player/impl/PersistentNexusPlayer.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/player/impl/PersistentNexusPlayer.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/scoreboard/HubScoreboardConfiguration.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/scoreboard/HubScoreboardConfiguration.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/scoreboard/adapters/BannedScore.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/scoreboard/adapters/BannedScore.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/Hub.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/Hub.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/command/RegisterCommand.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/command/RegisterCommand.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/CosmeticPlayer.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/CosmeticPlayer.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/scoreboard/HubScoreboardConfiguration.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/scoreboard/HubScoreboardConfiguration.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/hub-1.0-SNAPSHOT.jar" beforeDir="false" afterPath="$PROJECT_DIR$/target/hub-1.0-SNAPSHOT.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/maven-archiver/pom.properties" beforeDir="false" afterPath="$PROJECT_DIR$/target/maven-archiver/pom.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/original-hub-1.0-SNAPSHOT.jar" beforeDir="false" afterPath="$PROJECT_DIR$/target/original-hub-1.0-SNAPSHOT.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/dependency-reduced-pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/plugin.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/plugin.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/Hub.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/command/CosmeticsCommand.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/command/RegisterCommand.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/command/SettingsCommand.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/CosmeticManager.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/CosmeticPlayer.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/CosmeticsMenu$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/CosmeticsMenu$2.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/CosmeticsMenu$3.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/CosmeticsMenu.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/armor/ArmorOutfit.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/armor/ArmorPart.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/armor/ArmorRunnable.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/armor/menu/ArmorMenu$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/armor/menu/ArmorMenu$2.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/armor/menu/ArmorMenu$3.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/armor/menu/ArmorMenu$4.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/armor/menu/ArmorMenu$5.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/armor/menu/ArmorMenu.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/armor/menu/ArmorsMenu$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/armor/menu/ArmorsMenu.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/ParticleType.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/format/ParticleFormat.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/format/ParticleFormatType.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/format/impl/ChromaFormat$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/format/impl/ChromaFormat.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/format/impl/DoubleSpiralFormat$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/format/impl/DoubleSpiralFormat.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/format/impl/HaloFormat$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/format/impl/HaloFormat.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/format/impl/SpiralFormat$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/format/impl/SpiralFormat.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/format/impl/TrailFormat$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/format/impl/TrailFormat.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/menu/ParticleMenu$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/menu/ParticleMenu$2.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/menu/ParticleMenu$3.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/menu/ParticleMenu.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/pet/Pet.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/pet/PetManager$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/pet/PetManager.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/pet/PetRunnable.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/pet/impl/BabyPigPet.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/pet/impl/HorsePet.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/pet/impl/SheepPet.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/pet/menu/PetMenu$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/pet/menu/PetMenu$2.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/pet/menu/PetMenu.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/listener/PlayerListener.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/manager/ItemManager$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/manager/ItemManager.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/manager/ServerSelectorManager$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/manager/ServerSelectorManager.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/scoreboard/HubScoreboardConfiguration.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/scoreboard/MultiPlexingScoreGetter.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/scoreboard/adapters/ScoreAdapter.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/settings/SettingsMenu.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/settings/buttons/FlyButton.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/settings/buttons/PrivateMessagesButton.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/settings/buttons/PrivateSoundsButton.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/Color.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ConnectionBuilder$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ConnectionBuilder$2.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ConnectionBuilder.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/GameProfileUtil.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/MathL.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ParticleEffect$BlockData.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ParticleEffect$ItemData.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ParticleEffect$NoteColor.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ParticleEffect$OrdinaryColor.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ParticleEffect$ParticleColor.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ParticleEffect$ParticleColorException.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ParticleEffect$ParticleData.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ParticleEffect$ParticleDataException.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ParticleEffect$ParticlePacket$PacketInstantiationException.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ParticleEffect$ParticlePacket$PacketSendingException.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ParticleEffect$ParticlePacket$VersionIncompatibleException.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ParticleEffect$ParticlePacket.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ParticleEffect$ParticleProperty.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ParticleEffect$ParticleVersionException.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ParticleEffect.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ReflectionUtils$DataType.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ReflectionUtils$PackageType.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ReflectionUtils.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/UUIDFetcher.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/plugin.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/hub-1.0-SNAPSHOT.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/maven-archiver/pom.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/original-hub-1.0-SNAPSHOT.jar" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -33,66 +116,74 @@
   <component name="CodeStyleSettingsInfer">
     <option name="done" value="true" />
   </component>
-  <component name="FileTemplateManagerImpl">
-    <option name="RECENT_TEMPLATES">
-      <list>
-        <option value="Class" />
-      </list>
-    </option>
-  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitSEFilterConfiguration">
-    <file-type-list>
-      <filtered-out-file-type name="LOCAL_BRANCH" />
-      <filtered-out-file-type name="REMOTE_BRANCH" />
-      <filtered-out-file-type name="TAG" />
-      <filtered-out-file-type name="COMMIT_BY_MESSAGE" />
-    </file-type-list>
-  </component>
   <component name="MacroExpansionManager">
-    <option name="directoryName" value="51aipyem" />
+    <option name="directoryName" value="91djldd4" />
   </component>
   <component name="MarkdownSettingsMigration">
     <option name="stateVersion" value="1" />
   </component>
+  <component name="MavenImportPreferences">
+    <option name="importingSettings">
+      <MavenImportingSettings>
+        <option name="downloadDocsAutomatically" value="true" />
+        <option name="downloadSourcesAutomatically" value="true" />
+      </MavenImportingSettings>
+    </option>
+  </component>
   <component name="ProjectCodeStyleSettingsMigration">
     <option name="version" value="2" />
   </component>
-  <component name="ProjectId" id="209B5PvCv3iFAAHQgmjdUb9GQGz" />
-  <component name="ProjectLevelVcsManager">
-    <ConfirmationsSetting value="2" id="Add" />
-  </component>
+  <component name="ProjectId" id="22hmpDkw6HGc6m2cqHUMejNe8l3" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent">
-    <property name="ASKED_ADD_EXTERNAL_FILES" value="true" />
-    <property name="ASKED_SHARE_PROJECT_CONFIGURATION_FILES" value="true" />
     <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
     <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
-    <property name="SHARE_PROJECT_CONFIGURATION_FILES" value="true" />
-    <property name="project.structure.last.edited" value="Modules" />
-    <property name="project.structure.proportion" value="0.15820312" />
-    <property name="project.structure.side.proportion" value="0.34256056" />
-    <property name="settings.editor.selected.configurable" value="preferences.pluginManager" />
-  </component>
-  <component name="RecentsManager">
-    <key name="MoveFile.RECENT_KEYS">
-      <recent name="C:\Users\chaot\OneDrive\Desktop\Nexus-main\src\main\java\com\hyzeria\hub\cache" />
-      <recent name="C:\Users\chaot\OneDrive\Desktop\Nexus-main\libs" />
-    </key>
-    <key name="ExtractSuperBase.RECENT_KEYS">
-      <recent name="com.hyzeria.hub.cosmetics" />
-    </key>
   </component>
   <component name="RunManager">
-    <configuration name="hub [clean,install]" type="MavenRunConfiguration" factoryName="Maven" nameIsGenerated="true">
+    <configuration name="Nexus build" type="MavenRunConfiguration" factoryName="Maven">
       <MavenSettings>
-        <option name="myGeneralSettings" />
-        <option name="myRunnerSettings" />
+        <option name="myGeneralSettings">
+          <MavenGeneralSettings>
+            <option name="alwaysUpdateSnapshots" value="false" />
+            <option name="checksumPolicy" value="NOT_SET" />
+            <option name="failureBehavior" value="NOT_SET" />
+            <option name="localRepository" value="" />
+            <option name="mavenHome" value="Bundled (Maven 3)" />
+            <option name="nonRecursive" value="false" />
+            <option name="outputLevel" value="INFO" />
+            <option name="pluginUpdatePolicy" value="DEFAULT" />
+            <option name="printErrorStackTraces" value="false" />
+            <option name="showDialogWithAdvancedSettings" value="false" />
+            <option name="threads" />
+            <option name="useMavenConfig" value="false" />
+            <option name="usePluginRegistry" value="false" />
+            <option name="userSettingsFile" value="" />
+            <option name="workOffline" value="false" />
+          </MavenGeneralSettings>
+        </option>
+        <option name="myRunnerSettings">
+          <MavenRunnerSettings>
+            <option name="delegateBuildToMaven" value="false" />
+            <option name="environmentProperties">
+              <map />
+            </option>
+            <option name="jreName" value="#USE_PROJECT_JDK" />
+            <option name="mavenProperties">
+              <map />
+            </option>
+            <option name="passParentEnv" value="true" />
+            <option name="runMavenInBackground" value="true" />
+            <option name="skipTests" value="false" />
+            <option name="vmOptions" value="" />
+          </MavenRunnerSettings>
+        </option>
         <option name="myRunnerParameters">
           <MavenRunnerParameters>
             <option name="profiles">
@@ -101,7 +192,7 @@
             <option name="goals">
               <list>
                 <option value="clean" />
-                <option value="install" />
+                <option value="package" />
               </list>
             </option>
             <option name="pomFileName" />
@@ -109,7 +200,7 @@
               <map />
             </option>
             <option name="resolveToWorkspace" value="false" />
-            <option name="workingDirPath" value="$PROJECT_DIR$" />
+            <option name="workingDirPath" value="D:\MineRIP\Nexus" />
           </MavenRunnerParameters>
         </option>
       </MavenSettings>
@@ -119,134 +210,12 @@
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="f1033641-5c34-4b4a-94e3-8b26094b7923" name="Changes" comment="" />
-      <created>1635446739770</created>
+      <changelist id="c20fd2a8-1152-4104-9346-fe7cbba6c7e5" name="Changes" comment="" />
+      <created>1640298377624</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1635446739770</updated>
+      <updated>1640298377624</updated>
     </task>
-    <task id="LOCAL-00001" summary="retard faggot retardf">
-      <created>1635448198366</created>
-      <option name="number" value="00001" />
-      <option name="presentableId" value="LOCAL-00001" />
-      <option name="project" value="LOCAL" />
-      <updated>1635448198366</updated>
-    </task>
-    <task id="LOCAL-00002" summary="retard faggot retardf">
-      <created>1635448226429</created>
-      <option name="number" value="00002" />
-      <option name="presentableId" value="LOCAL-00002" />
-      <option name="project" value="LOCAL" />
-      <updated>1635448226429</updated>
-    </task>
-    <task id="LOCAL-00003" summary="particle items">
-      <created>1636075185089</created>
-      <option name="number" value="00003" />
-      <option name="presentableId" value="LOCAL-00003" />
-      <option name="project" value="LOCAL" />
-      <updated>1636075185089</updated>
-    </task>
-    <task id="LOCAL-00004" summary="cleaned up maven a bit cause NMS libraries exist so you dont need spigot jars">
-      <created>1636508895991</created>
-      <option name="number" value="00004" />
-      <option name="presentableId" value="LOCAL-00004" />
-      <option name="project" value="LOCAL" />
-      <updated>1636508895991</updated>
-    </task>
-    <task id="LOCAL-00005" summary="Stuff">
-      <created>1636523271053</created>
-      <option name="number" value="00005" />
-      <option name="presentableId" value="LOCAL-00005" />
-      <option name="project" value="LOCAL" />
-      <updated>1636523271053</updated>
-    </task>
-    <task id="LOCAL-00006" summary="scoreboard update">
-      <created>1636591497361</created>
-      <option name="number" value="00006" />
-      <option name="presentableId" value="LOCAL-00006" />
-      <option name="project" value="LOCAL" />
-      <updated>1636591497361</updated>
-    </task>
-    <task id="LOCAL-00007" summary="added a tab might switch to NV6s tabapi later on">
-      <created>1636647158751</created>
-      <option name="number" value="00007" />
-      <option name="presentableId" value="LOCAL-00007" />
-      <option name="project" value="LOCAL" />
-      <updated>1636647158751</updated>
-    </task>
-    <task id="LOCAL-00008" summary="snow :D">
-      <created>1636654023234</created>
-      <option name="number" value="00008" />
-      <option name="presentableId" value="LOCAL-00008" />
-      <option name="project" value="LOCAL" />
-      <updated>1636654023234</updated>
-    </task>
-    <task id="LOCAL-00009" summary="Changed to VISUAL_'s queue system and remove Portal">
-      <created>1638326924838</created>
-      <option name="number" value="00009" />
-      <option name="presentableId" value="LOCAL-00009" />
-      <option name="project" value="LOCAL" />
-      <updated>1638326924838</updated>
-    </task>
-    <task id="LOCAL-00010" summary="Server Selector Update and New Listeners">
-      <created>1639152952263</created>
-      <option name="number" value="00010" />
-      <option name="presentableId" value="LOCAL-00010" />
-      <option name="project" value="LOCAL" />
-      <updated>1639152952263</updated>
-    </task>
-    <task id="LOCAL-00011" summary="updated depends in maven">
-      <created>1639156169829</created>
-      <option name="number" value="00011" />
-      <option name="presentableId" value="LOCAL-00011" />
-      <option name="project" value="LOCAL" />
-      <updated>1639156169829</updated>
-    </task>
-    <task id="LOCAL-00012" summary="updated depends in mavenasdasdfawrfawsdf">
-      <created>1639359321588</created>
-      <option name="number" value="00012" />
-      <option name="presentableId" value="LOCAL-00012" />
-      <option name="project" value="LOCAL" />
-      <updated>1639359321588</updated>
-    </task>
-    <task id="LOCAL-00013" summary="changes">
-      <created>1639713053481</created>
-      <option name="number" value="00013" />
-      <option name="presentableId" value="LOCAL-00013" />
-      <option name="project" value="LOCAL" />
-      <updated>1639713053481</updated>
-    </task>
-    <option name="localTasksCounter" value="14" />
     <servers />
-  </component>
-  <component name="Vcs.Log.Tabs.Properties">
-    <option name="TAB_STATES">
-      <map>
-        <entry key="MAIN">
-          <value>
-            <State />
-          </value>
-        </entry>
-      </map>
-    </option>
-  </component>
-  <component name="VcsManagerConfiguration">
-    <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
-    <MESSAGE value="retard faggot retardf" />
-    <MESSAGE value="particle items" />
-    <MESSAGE value="cleaned up maven a bit cause NMS libraries exist so you dont need spigot jars" />
-    <MESSAGE value="new events for stuff" />
-    <MESSAGE value="ok" />
-    <MESSAGE value="new utilities thanks growly" />
-    <MESSAGE value="Stuff" />
-    <MESSAGE value="scoreboard update" />
-    <MESSAGE value="added a tab might switch to NV6s tabapi later on" />
-    <MESSAGE value="snow :D" />
-    <MESSAGE value="Changed to VISUAL_'s queue system and remove Portal" />
-    <MESSAGE value="Server Selector Update and New Listeners" />
-    <MESSAGE value="updated depends in maven" />
-    <MESSAGE value="updated depends in mavenasdasdfawrfawsdf" />
-    <MESSAGE value="changes" />
-    <option name="LAST_COMMIT_MESSAGE" value="changes" />
   </component>
 </project>

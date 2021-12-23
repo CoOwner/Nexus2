@@ -1,7 +1,9 @@
 name: Nexus
-version: 1.0
-author: VISUAL_
-contributor: Bunni
+version: ${git.commit.id.abbrev}
 main: com.hyzeria.hub.Hub
-description: A simple hub plugin
-depend: [Spartan, Pivot]
+
+author: VISUAL_ & Emily
+description: A HubCore for MineRIP
+website: https://www.mine.rip/
+
+depend: [BunniLib, ProtocolLib, Pivot]
