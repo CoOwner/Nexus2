@@ -54,14 +54,7 @@ public class CosmeticManager {
         this.cosmeticPlayerMap.putIfAbsent(uuid, cosmeticPlayer);
     }
 
-    public CosmeticManager() {
-        final long milli = System.currentTimeMillis();
 
-
-        final long finalMilli = System.currentTimeMillis() - milli;
-
-        System.out.println("[Mongo] Initialized Mongo in " + finalMilli + "ms!");
-    }
 
 
 

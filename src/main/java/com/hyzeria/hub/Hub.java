@@ -1,5 +1,6 @@
 package com.hyzeria.hub;
 
+import co.aikar.commands.PaperCommandManager;
 import com.google.common.io.ByteArrayDataInput;
 import com.google.common.io.ByteStreams;
 import com.hyzeria.hub.cache.PlayerCache;
@@ -41,6 +42,7 @@ public class Hub extends JavaPlugin implements PluginMessageListener {
             .setDisplayName(" ")
             .toButton();
 
+
     @Getter
     private static Hub instance;
 
@@ -66,7 +68,10 @@ public class Hub extends JavaPlugin implements PluginMessageListener {
         this.getServer().getPluginManager().registerEvents(new PlayerListener(this), this);
         this.getServer().getPluginManager().registerEvents(new ClientListener(), this);
 
-        ;
+        PaperCommandManager manager = new PaperCommandManager(this);
+
+
+
         FrozenTabHandler.setLayoutProvider(new TabProvider());
 
 //        ImmutableList.of(

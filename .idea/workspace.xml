@@ -4,109 +4,17 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c20fd2a8-1152-4104-9346-fe7cbba6c7e5" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/Nexus-main.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/codeStyles/Project.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/codeStyles/Project.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/uiDesigner.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+    <list default="true" id="c20fd2a8-1152-4104-9346-fe7cbba6c7e5" name="Changes" comment="new pomxml">
+      <change beforePath="$PROJECT_DIR$/.idea/jarRepositories.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/dependency-reduced-pom.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/Hub.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/Hub.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/command/CosmeticsCommand.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/command/NexusCommand.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/command/NexusCommand.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/command/SettingsCommand.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/cosmetics/CosmeticManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/cosmetics/CosmeticManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/manager/ItemManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/manager/ItemManager.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/resources/plugin.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/plugin.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/Hub.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/command/CosmeticsCommand.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/command/RegisterCommand.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/command/SettingsCommand.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/CosmeticManager.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/CosmeticPlayer.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/CosmeticsMenu$1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/CosmeticsMenu$2.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/CosmeticsMenu$3.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/CosmeticsMenu.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/armor/ArmorOutfit.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/armor/ArmorPart.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/armor/ArmorRunnable.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/armor/menu/ArmorMenu$1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/armor/menu/ArmorMenu$2.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/armor/menu/ArmorMenu$3.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/armor/menu/ArmorMenu$4.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/armor/menu/ArmorMenu$5.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/armor/menu/ArmorMenu.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/armor/menu/ArmorsMenu$1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/armor/menu/ArmorsMenu.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/ParticleType.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/format/ParticleFormat.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/format/ParticleFormatType.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/format/impl/ChromaFormat$1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/format/impl/ChromaFormat.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/format/impl/DoubleSpiralFormat$1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/format/impl/DoubleSpiralFormat.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/format/impl/HaloFormat$1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/format/impl/HaloFormat.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/format/impl/SpiralFormat$1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/format/impl/SpiralFormat.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/format/impl/TrailFormat$1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/format/impl/TrailFormat.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/menu/ParticleMenu$1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/menu/ParticleMenu$2.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/menu/ParticleMenu$3.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/particle/menu/ParticleMenu.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/pet/Pet.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/pet/PetManager$1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/pet/PetManager.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/pet/PetRunnable.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/pet/impl/BabyPigPet.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/pet/impl/HorsePet.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/pet/impl/SheepPet.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/pet/menu/PetMenu$1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/pet/menu/PetMenu$2.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/cosmetics/pet/menu/PetMenu.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/listener/PlayerListener.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/manager/ItemManager$1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/manager/ItemManager.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/manager/ServerSelectorManager$1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/manager/ServerSelectorManager.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/scoreboard/HubScoreboardConfiguration.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/scoreboard/MultiPlexingScoreGetter.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/scoreboard/adapters/ScoreAdapter.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/settings/SettingsMenu.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/settings/buttons/FlyButton.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/settings/buttons/PrivateMessagesButton.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/settings/buttons/PrivateSoundsButton.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/Color.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ConnectionBuilder$1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ConnectionBuilder$2.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ConnectionBuilder.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/GameProfileUtil.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/MathL.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ParticleEffect$BlockData.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ParticleEffect$ItemData.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ParticleEffect$NoteColor.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ParticleEffect$OrdinaryColor.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ParticleEffect$ParticleColor.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ParticleEffect$ParticleColorException.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ParticleEffect$ParticleData.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ParticleEffect$ParticleDataException.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ParticleEffect$ParticlePacket$PacketInstantiationException.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ParticleEffect$ParticlePacket$PacketSendingException.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ParticleEffect$ParticlePacket$VersionIncompatibleException.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ParticleEffect$ParticlePacket.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ParticleEffect$ParticleProperty.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ParticleEffect$ParticleVersionException.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ParticleEffect.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ReflectionUtils$DataType.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ReflectionUtils$PackageType.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/ReflectionUtils.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/hyzeria/hub/util/UUIDFetcher.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/plugin.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/hub-1.0-SNAPSHOT.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/maven-archiver/pom.properties" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/original-hub-1.0-SNAPSHOT.jar" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -115,6 +23,13 @@
   </component>
   <component name="CodeStyleSettingsInfer">
     <option name="done" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -216,6 +131,29 @@
       <option name="presentableId" value="Default" />
       <updated>1640298377624</updated>
     </task>
+    <task id="LOCAL-00001" summary="new pomxml">
+      <created>1640300118962</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1640300118962</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="new pomxml" />
+    <option name="LAST_COMMIT_MESSAGE" value="new pomxml" />
   </component>
 </project>

@@ -5,6 +5,8 @@ import com.hyzeria.hub.Hub;
 //import com.hyzeria.nucleus.util.ItemBuilder;
 //import com.hyzeria.nucleus.util.PlayerUtils;
 //import com.hyzeria.pivot.util.CC;
+import com.hyzeria.hub.cosmetics.CosmeticsMenu;
+import com.hyzeria.hub.settings.SettingsMenu;
 import org.bukkit.*;
 import org.bukkit.enchantments.Enchantment;
 import org.bukkit.entity.Arrow;
@@ -125,8 +127,8 @@ public class ItemManager {
     }
 
     private void setupJobs() {
-        this.itemJobs.put(this.personalSettingsItem.getItemMeta().getDisplayName(), (player, event) -> player.chat("/settings"));
-        this.itemJobs.put(this.cosmeticsItem.getItemMeta().getDisplayName(), (player, event) -> player.chat("/cosmetics"));
+        this.itemJobs.put(this.personalSettingsItem.getItemMeta().getDisplayName(), (player, event) ->new SettingsMenu().openMenu(player));
+        this.itemJobs.put(this.cosmeticsItem.getItemMeta().getDisplayName(), (player, event) -> new CosmeticsMenu().openMenu(player));
         this.itemJobs.put(this.serverNavigatorItem.getItemMeta().getDisplayName(), (player, event) -> player.openInventory(this.plugin.getServerSelectorManager().getInventory()));
 
         this.itemJobs.put(this.snowBallItem.getItemMeta().getDisplayName(), (player, event) -> {

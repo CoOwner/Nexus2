@@ -6,4 +6,4 @@ author: VISUAL_ & Emily
 description: A HubCore for MineRIP
 website: https://www.mine.rip/
 
-depend: [BunniLib, ProtocolLib, Pivot]
+depend: [BunniLibrary, ProtocolLib, Pivot]
