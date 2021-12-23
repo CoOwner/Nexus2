@@ -88,7 +88,7 @@ public class PlayerListener implements Listener {
 //                new RuleAgreementMenu(this.plugin).openMenu(player);
 //            }, 1L);
 //        }
-
+//
 
 
 //        Arrays.stream(JOIN_MESSAGE)

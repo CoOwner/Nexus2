@@ -13,7 +13,10 @@ import rip.mine.spartan.util.LinkedList;
 public final class HubScoreboardConfiguration {
     public static ScoreboardConfiguration create() {
         ScoreboardConfiguration configuration = new ScoreboardConfiguration();
-        configuration.setTitleGetter(new TitleGetter("&6&lMineRIP "));
+//        if(ServerUtil.getServerName().contains("hub-restricted")) {
+//            configuration.setTitleGetter(new TitleGetter("&6&lMineRIP &7⎜&fRestricted  "));
+//        } else
+            configuration.setTitleGetter(new TitleGetter("&6&lMineRIP  "));
         configuration.setScoreGetter(
                 new MultiPlexingScoreGetter(new ScoreAdapter(),
                         new BannedScore() {

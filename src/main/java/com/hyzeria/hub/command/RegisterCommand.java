@@ -46,7 +46,6 @@ public class RegisterCommand implements TabExecutor {
             } catch (Exception e) {
                 e.printStackTrace();
             }
-
             String horseShit2 = "";
 
             try {

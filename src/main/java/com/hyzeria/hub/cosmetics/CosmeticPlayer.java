@@ -53,6 +53,7 @@ public class CosmeticPlayer {
             return;
         }
 
+
         this.armorOutfit = ArmorOutfit.getOutfit(document.getString("armor_outfit"));
 
         JsonArray array = JSON_PARSER.parse(document.getString("armor_parts")).getAsJsonArray();

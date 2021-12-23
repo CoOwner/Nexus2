@@ -39,6 +39,10 @@ public class ClientListener implements Listener {
 //                getByPlayer(player.getUniqueId()
         );
 
+        if (player.hasPermission("pivot.staff")) {
+            tag.add(CC.translate("&6&lStaff&"));
+        }
+
         if (queue != null) {
             tag.add(CC.translate("&c&lQueue&7► &6&l" + queue.getName() + "&8: &7&f#" + queue.getPosition(player.getUniqueId()) + " &6&l/ &f" + queue.getPlayers().size() ));
         }

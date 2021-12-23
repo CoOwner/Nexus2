@@ -20,5 +20,6 @@ public class BannedScore implements BiConsumer<Player, LinkedList<String>> {
     @Override
     public void accept(Player player, LinkedList<String> lines) {
 //todo: soon.
-    }
+
+        }
 }

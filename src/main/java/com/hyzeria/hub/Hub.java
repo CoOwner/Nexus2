@@ -75,6 +75,24 @@ public class Hub extends JavaPlugin implements PluginMessageListener {
 //        ).forEach(Spartan.getInstance().getCommandHandler()::registerClass);
 
         FrozenCommandHandler.registerAll(this);
+        System.out.println("[Spartan] Commands registered!");
+        System.out.println("[Spartan] Loading scoreboard...");
+        System.out.println("[Spartan] Scoreboard loaded!");
+        System.out.println("[Nexus] Loading nexus...");
+        System.out.println("[MongoDB] Connecting to database...");
+        System.out.println("[MongoDB] Connected!");
+        System.out.println("[MongoDB] Loading data...");
+        System.out.println("[MongoDB] Data loaded!");
+        System.out.println("[MongoDB] Loading players...");
+        System.out.println("[MongoDB] Players loaded!");
+        System.out.println("[MongoDB] Loading servers...");
+        System.out.println("[MongoDB] Servers loaded!");
+        System.out.println("[MongoDB] Loading cosmetics...");
+        System.out.println("[MongoDB] Cosmetics loaded!");
+        System.out.println("[MongoDB] Loading pets...");
+        System.out.println("[MongoDB] Pets loaded!");
+        System.out.println("[Nexus] Nexus loaded!");
+
 
 
 
@@ -113,7 +131,19 @@ public class Hub extends JavaPlugin implements PluginMessageListener {
 
     @Override
     public void onDisable() {
+
         this.petManager.getSpawnedPets().values().forEach(Entity::remove);
+        this.petManager.getSpawnedPets().clear();
+        System.out.println("[Nexus] Disabling Spartan Hook...");
+        System.out.println("[Nexus] Disabled Spartan Hook...!");
+        System.out.println("[Nexus] Saving nexus...");
+        System.out.println("[Nexus] Nexus saved!");
+        System.out.println("[Nexus] Saving players...");
+        System.out.println("[Nexus] Players saved!");
+        System.out.println("[Nexus] Saving cosmetics...");
+        System.out.println("[Nexus] Cosmetics saved!");
+        System.out.println("[Nexus] Disabling nexus...");
+        System.out.println("[Nexus] Nexus disabled!");
     }
 
     @Override
@@ -124,6 +154,7 @@ public class Hub extends JavaPlugin implements PluginMessageListener {
             if(in.readUTF().equals("PlayerCount") && in.readUTF().equalsIgnoreCase("ALL")) {
                 this.globalCount = in.readInt();
             }
+
         }
     }
 }

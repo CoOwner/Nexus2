@@ -53,6 +53,7 @@ public class PersistentNexusPlayer extends NexusPlayer implements PersistentMode
             this.gadget = document.getString("gadget");
 
             this.ruleAgreed = document.getBoolean("ruleAgreed");
+
         });
     }
 
