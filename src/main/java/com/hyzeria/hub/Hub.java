@@ -1,9 +1,11 @@
 package com.hyzeria.hub;
 
+import co.aikar.commands.CommandManager;
 import co.aikar.commands.PaperCommandManager;
 import com.google.common.io.ByteArrayDataInput;
 import com.google.common.io.ByteStreams;
 import com.hyzeria.hub.cache.PlayerCache;
+import com.hyzeria.hub.command.NexusCommand;
 import com.hyzeria.hub.cosmetics.CosmeticManager;
 import com.hyzeria.hub.cosmetics.pet.PetManager;
 import com.hyzeria.hub.listener.ClientListener;
@@ -11,6 +13,7 @@ import com.hyzeria.hub.listener.PlayerListener;
 import com.hyzeria.hub.manager.ItemManager;
 import com.hyzeria.hub.manager.ServerSelectorManager;
 import com.hyzeria.hub.player.impl.PersistentNexusPlayer;
+import com.hyzeria.hub.processor.NexusSettingsProcessor;
 import com.hyzeria.hub.scoreboard.HubScoreboardConfiguration;
 import com.hyzeria.hub.handler.StorageHandler;
 import com.hyzeria.hub.tab.TabProvider;
@@ -31,12 +34,15 @@ import org.bson.Document;
 import org.bukkit.Material;
 import org.bukkit.event.player.PlayerQuitEvent;
 import rip.mine.spartan.tab.FrozenTabHandler;
+import xyz.mkotb.configapi.ConfigFactory;
 
 import java.util.concurrent.CompletableFuture;
 
 
 @Getter
 public class Hub extends JavaPlugin implements PluginMessageListener {
+    private NexusSettingsProcessor settingsProcessor;
+
 
     public static final Button GLASS = new ItemBuilder(Material.STAINED_GLASS_PANE, 15)
             .setDisplayName(" ")
@@ -53,11 +59,14 @@ public class Hub extends JavaPlugin implements PluginMessageListener {
     private CosmeticManager cosmeticManager;
     private final PlayerCache<PersistentNexusPlayer> persistentPlayerCache = new BasicPlayerCache<>();
     private int globalCount;
+    final ConfigFactory configFactory = ConfigFactory.newFactory(this);
+
 
 
     @Override
     public void onEnable() {
         instance = this;
+        this.settingsProcessor = this.configFactory.fromFile("options", NexusSettingsProcessor.class);
 
         this.serverSelectorManager = new ServerSelectorManager(this);
         this.itemManager = new ItemManager(this);
@@ -65,13 +74,23 @@ public class Hub extends JavaPlugin implements PluginMessageListener {
         this.cosmeticManager = new CosmeticManager(this);
         this.storageHandler = new StorageHandler();
 
+//        if (this.settingsProcessor.isAntiGrief()) {
+//            this.getServer().getPluginManager().registerEvents(new AntiListener(this), this);
+//        }
+
+
         this.getServer().getPluginManager().registerEvents(new PlayerListener(this), this);
         this.getServer().getPluginManager().registerEvents(new ClientListener(), this);
 
+        //ACF Loader
         PaperCommandManager manager = new PaperCommandManager(this);
 
+        manager.registerCommand(new NexusCommand(this));
+        manager.enableUnstableAPI("help");
 
+        System.out.println("[Nexus] Commands registered");
 
+        //End ACF Loader
         FrozenTabHandler.setLayoutProvider(new TabProvider());
 
 //        ImmutableList.of(
@@ -153,6 +172,7 @@ public class Hub extends JavaPlugin implements PluginMessageListener {
 
     @Override
     public void onPluginMessageReceived(String channel, Player player, byte[] bytes) {
+        this.configFactory.save("options", this.settingsProcessor);
         if(channel.equals("BungeeCord")) {
             ByteArrayDataInput in = ByteStreams.newDataInput(bytes);
 
@@ -161,5 +181,6 @@ public class Hub extends JavaPlugin implements PluginMessageListener {
             }
 
         }
+
     }
 }

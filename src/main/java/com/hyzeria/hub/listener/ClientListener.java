@@ -40,7 +40,7 @@ public class ClientListener implements Listener {
         );
 
         if (player.hasPermission("pivot.staff")) {
-            tag.add(CC.translate("&6&lStaff&"));
+            tag.add(CC.translate("&7&lStaff"));
         }
 
         if (queue != null) {

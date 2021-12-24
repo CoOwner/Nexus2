@@ -88,10 +88,27 @@
             <scope>system</scope>
             <systemPath>${pom.basedir}/libs/LAPI.jar</systemPath>
         </dependency>
+<!--        <dependency>-->
+<!--            <groupId>me.bunni.lib</groupId>-->
+<!--            <artifactId>BunniLibrary</artifactId>-->
+<!--            <version>1.0-SNAPSHOT</version>-->
+<!--            <scope>system</scope>-->
+<!--            <systemPath>${pom.basedir}/libs/BunniLibrary.jar</systemPath>-->
+<!--        </dependency>-->
         <dependency>
             <groupId>co.aikar</groupId>
             <artifactId>acf-paper</artifactId>
             <version>0.5.0-SNAPSHOT</version>
+        </dependency>
+        <dependency>
+            <groupId>com.github.mkotb</groupId>
+            <artifactId>ConfigAPI</artifactId>
+            <version>e1c8df3f13</version>
+        </dependency>
+        <dependency>
+            <groupId>io.papermc</groupId>
+            <artifactId>paperlib</artifactId>
+            <version>1.0.7</version>
         </dependency>
         <dependency>
             <groupId>com.github.cryptomorin</groupId>

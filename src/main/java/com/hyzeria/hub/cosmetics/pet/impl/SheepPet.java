@@ -20,7 +20,6 @@ public class SheepPet extends Pet {
         sheep.setColor(DyeColor.BLUE);
         sheep.setAdult();
 
-        player.playSound(player.getLocation(), Sound.SHEEP_WALK, 1F, 1F);
         Hub.getInstance().getPetManager().addSpawnedPet(player, sheep);
 
         return sheep;

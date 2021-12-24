@@ -3,6 +3,7 @@ package com.hyzeria.hub.listener;
 import com.google.common.collect.Lists;
 import com.hyzeria.hub.Hub;
 import com.hyzeria.hub.cosmetics.CosmeticPlayer;
+import io.papermc.lib.PaperLib;
 import lombok.RequiredArgsConstructor;
 import me.lucko.helper.Schedulers;
 import org.apache.commons.lang.StringUtils;
@@ -81,6 +82,13 @@ public class PlayerListener implements Listener {
 
         player.setWalkSpeed(0.4F);
 
+        if (this.plugin.getSettingsProcessor().getSpawnLocation() != null) {
+            PaperLib.teleportAsync(player, this.plugin.getSettingsProcessor().getSpawnLocation());
+        } else {
+            if (player.isOp()) {
+                player.sendMessage(CC.B_PRIMARY + "[Nexus] " + CC.SECONDARY + "Hey! You should set the spawn location via /nexus setup.");
+            }
+        }
 //        final PersistentNexusPlayer nexusPlayer = this.plugin.getPersistentPlayerCache().getByPlayer(player);
 //
 //        if (!nexusPlayer.isRuleAgreed()) {

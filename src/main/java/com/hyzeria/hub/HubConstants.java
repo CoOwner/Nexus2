@@ -11,7 +11,7 @@ import org.bukkit.ChatColor;
 @UtilityClass
 public class HubConstants {
 
-    public static final String CHAT_PREFIX = ChatColor.GOLD + ChatColor.BOLD.toString() + "Hub " + ChatColor.GRAY + ChatColor.BOLD + "»" + " " + ChatColor.AQUA;
+    public static final String CHAT_PREFIX = ChatColor.GOLD + ChatColor.BOLD.toString() + "Nexus " + ChatColor.GRAY + ChatColor.BOLD + "»" + " " + ChatColor.AQUA;
 
     public static final String SERVER_NAME = "MineRIP";
     public static final String RULES_PAGE = "mine.rip/rules";
