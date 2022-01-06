@@ -8,6 +8,7 @@ import com.hyzeria.hub.cache.PlayerCache;
 import com.hyzeria.hub.command.NexusCommand;
 import com.hyzeria.hub.cosmetics.CosmeticManager;
 import com.hyzeria.hub.cosmetics.pet.PetManager;
+import com.hyzeria.hub.listener.AntiListener;
 import com.hyzeria.hub.listener.ClientListener;
 import com.hyzeria.hub.listener.PlayerListener;
 import com.hyzeria.hub.manager.ItemManager;
@@ -74,13 +75,14 @@ public class Hub extends JavaPlugin implements PluginMessageListener {
         this.cosmeticManager = new CosmeticManager(this);
         this.storageHandler = new StorageHandler();
 
-//        if (this.settingsProcessor.isAntiGrief()) {
-//            this.getServer().getPluginManager().registerEvents(new AntiListener(this), this);
-//        }
+        if (this.settingsProcessor.isAntiGrief()) {
+            this.getServer().getPluginManager().registerEvents(new AntiListener(this), this);
+        }
 
 
         this.getServer().getPluginManager().registerEvents(new PlayerListener(this), this);
         this.getServer().getPluginManager().registerEvents(new ClientListener(), this);
+
 
         //ACF Loader
         PaperCommandManager manager = new PaperCommandManager(this);

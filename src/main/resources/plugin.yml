@@ -1,5 +1,5 @@
 name: Nexus
-version: ${git.commit.id.abbrev}
+version: 2.0.1
 main: com.hyzeria.hub.Hub
 
 author: VISUAL_ & Emily

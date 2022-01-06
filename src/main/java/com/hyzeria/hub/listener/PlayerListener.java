@@ -21,10 +21,12 @@ import org.bukkit.event.entity.EntityDamageByEntityEvent;
 import org.bukkit.event.entity.EntityDamageEvent;
 import org.bukkit.event.entity.FoodLevelChangeEvent;
 import org.bukkit.event.player.*;
+import org.bukkit.event.server.ServerCommandEvent;
 import org.bukkit.event.weather.ThunderChangeEvent;
 import org.bukkit.event.weather.WeatherChangeEvent;
 import com.hyzeria.hub.menu.RuleAgreementMenu;
 import com.hyzeria.hub.player.impl.PersistentNexusPlayer;
+import rip.mine.pivot.Pivot;
 import rip.mine.pivot.PivotConstants;
 import rip.mine.pivot.util.CC;
 import rip.mine.pivot.util.Clickable;
@@ -89,6 +91,10 @@ public class PlayerListener implements Listener {
                 player.sendMessage(CC.B_PRIMARY + "[Nexus] " + CC.SECONDARY + "Hey! You should set the spawn location via /nexus setup.");
             }
         }
+
+
+
+        
 //        final PersistentNexusPlayer nexusPlayer = this.plugin.getPersistentPlayerCache().getByPlayer(player);
 //
 //        if (!nexusPlayer.isRuleAgreed()) {
