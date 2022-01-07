@@ -4,11 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c20fd2a8-1152-4104-9346-fe7cbba6c7e5" name="Changes" comment="added to do for dreamzy to help with">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/scoreboard/HubScoreboardConfiguration.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/scoreboard/HubScoreboardConfiguration.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/scoreboard/adapters/ScoreAdapter.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/scoreboard/adapters/ScoreAdapter.java" afterDir="false" />
-    </list>
+    <list default="true" id="c20fd2a8-1152-4104-9346-fe7cbba6c7e5" name="Changes" comment="Finished Ban Scoreboard and redid some stuff with scoreboard" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -165,7 +161,14 @@
       <option name="project" value="LOCAL" />
       <updated>1641469764544</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="Finished Ban Scoreboard and redid some stuff with scoreboard">
+      <created>1641592944191</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1641592944191</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -187,6 +190,7 @@
     <MESSAGE value="stuff done and finishedACF implements  and deployed on all Hubs" />
     <MESSAGE value="maven update and fixed jar name" />
     <MESSAGE value="added to do for dreamzy to help with" />
-    <option name="LAST_COMMIT_MESSAGE" value="added to do for dreamzy to help with" />
+    <MESSAGE value="Finished Ban Scoreboard and redid some stuff with scoreboard" />
+    <option name="LAST_COMMIT_MESSAGE" value="Finished Ban Scoreboard and redid some stuff with scoreboard" />
   </component>
 </project>
