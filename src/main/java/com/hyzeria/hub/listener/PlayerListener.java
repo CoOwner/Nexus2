@@ -77,12 +77,11 @@ public class PlayerListener implements Listener {
         event.setJoinMessage(null);
 
         player.getInventory().clear();
-        player.setPlayerWeather(WeatherType.DOWNFALL); //for snow
         player.setHealth(20);
         player.setFoodLevel(20);
         player.setGameMode(GameMode.ADVENTURE);
 
-        player.setWalkSpeed(0.4F);
+        player.setWalkSpeed(0.5F);
 
         if (this.plugin.getSettingsProcessor().getSpawnLocation() != null) {
             PaperLib.teleportAsync(player, this.plugin.getSettingsProcessor().getSpawnLocation());

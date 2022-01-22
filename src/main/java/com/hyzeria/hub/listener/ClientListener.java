@@ -43,17 +43,18 @@ public class ClientListener implements Listener {
             tag.add(CC.translate("&7&lStaff"));
         }
 
+
         if (queue != null) {
             tag.add(CC.translate("&c&lQueue&7► &6&l" + queue.getName() + "&8: &7&f#" + queue.getPosition(player.getUniqueId()) + " &6&l/ &f" + queue.getPlayers().size() ));
+            System.out.println(player.getName() + " is in queue " + queue.getName());
         }
-        tag.add(CC.translate(nameTag));
+        tag.add(CC.translate(nameTag)
+        );
         return tag;
     }
 
     @EventHandler
     public void onJoin(PlayerJoinEvent event) {
-
-
         Player player = event.getPlayer();
         Bukkit.getServer().getScheduler().runTaskLater(Hub.getInstance(), () -> {
             this.updateNameTag(player);
