@@ -195,6 +195,8 @@ public class PetManager implements Listener {
                 cosmeticPlayer.setActivePet(null);
             }
         }
+
+
     }
 
     public void addSpawnedPet(Player player, LivingEntity entity) {

@@ -21,7 +21,7 @@ public class StorageHandler {
     private final MongoCollection<Document> playerCollection;
 
     public StorageHandler() {
-        this.client = new MongoClient(new MongoClientURI("mongodb://45.41.241.70:27017"));
+        this.client = new MongoClient(new MongoClientURI("mongodb://172.19.0.1:27017"));
 
         this.database = this.client.getDatabase("Nexus");
         this.playerCollection = this.database.getCollection("nexus_players");

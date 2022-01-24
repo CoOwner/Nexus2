@@ -29,7 +29,7 @@ public class CosmeticManager {
     private final MongoCollection<Document> cosmeticsCollection;
 
 
-    MongoClient mongoClient = new MongoClient(new MongoClientURI("mongodb://45.41.241.70:27017"));
+    MongoClient mongoClient = new MongoClient(new MongoClientURI("mongodb://172.19.0.1:27017"));
     MongoDatabase database = mongoClient.getDatabase("Nexus");
 
 
