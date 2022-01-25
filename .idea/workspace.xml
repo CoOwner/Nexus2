@@ -4,11 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c20fd2a8-1152-4104-9346-fe7cbba6c7e5" name="Changes" comment="fixed memory leak lol">
+    <list default="true" id="c20fd2a8-1152-4104-9346-fe7cbba6c7e5" name="Changes" comment="New mongo db uri + prepare for switching to docker">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/settings/buttons/MusicButton.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/cosmetics/particle/format/impl/WingsFormat.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/cosmetics/particle/format/impl/WingsFormat.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/cosmetics/pet/PetManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/cosmetics/pet/PetManager.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/listener/ClientListener.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/listener/ClientListener.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/settings/SettingsMenu.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/settings/SettingsMenu.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -187,7 +186,14 @@
       <option name="project" value="LOCAL" />
       <updated>1642874486829</updated>
     </task>
-    <option name="localTasksCounter" value="9" />
+    <task id="LOCAL-00009" summary="New mongo db uri + prepare for switching to docker">
+      <created>1642996476454</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1642996476454</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -212,6 +218,7 @@
     <MESSAGE value="Finished Ban Scoreboard and redid some stuff with scoreboard" />
     <MESSAGE value="took out expire from scoreboard since its too long :shrug:" />
     <MESSAGE value="fixed memory leak lol" />
-    <option name="LAST_COMMIT_MESSAGE" value="fixed memory leak lol" />
+    <MESSAGE value="New mongo db uri + prepare for switching to docker" />
+    <option name="LAST_COMMIT_MESSAGE" value="New mongo db uri + prepare for switching to docker" />
   </component>
 </project>
