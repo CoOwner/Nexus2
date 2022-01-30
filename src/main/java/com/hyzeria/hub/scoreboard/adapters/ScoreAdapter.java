@@ -46,7 +46,7 @@ public class ScoreAdapter implements BiConsumer<Player, LinkedList<String>> {
             lines.add("&c&lBanned");
             lines.add("&cYou are banned from &6&lMineRIP");
             lines.add("&6Reason: " + CC.YELLOW + ban.getAddedReason());
-            lines.add("&6ID: " + CC.YELLOW + ban.getId());
+            lines.add("&6ID: " + CC.YELLOW + "#"+  ban.getId());
 //            lines.add("&6Ban expires in: " + CC.YELLOW + ban.getNiceDuration());
             lines.add("");
             lines.add("&3&b&7&m------------------");
@@ -56,7 +56,7 @@ public class ScoreAdapter implements BiConsumer<Player, LinkedList<String>> {
             lines.add("&c&lBanned");
             lines.add("&cYou are banned from &6&lMineRIP");
             lines.add("&6Reason: " + CC.YELLOW + ipban.getAddedReason());
-            lines.add("&6ID: " + CC.YELLOW + ipban.getId());
+            lines.add("&6ID: " + CC.YELLOW + "#"+  ipban.getId());
 //            lines.add("&6Ban expires in: " + CC.YELLOW + ban.getNiceDuration());
             lines.add("");
             lines.add("&6&b&7&m------------------");

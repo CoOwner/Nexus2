@@ -20,4 +20,7 @@ public class NexusSettingsProcessor {
 
 
     private Location spawnLocation = null;
+
+
+
 }

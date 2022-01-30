@@ -4,10 +4,18 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c20fd2a8-1152-4104-9346-fe7cbba6c7e5" name="Changes" comment="New mongo db uri + prepare for switching to docker">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/settings/buttons/MusicButton.java" afterDir="false" />
+    <list default="true" id="c20fd2a8-1152-4104-9346-fe7cbba6c7e5" name="Changes" comment="Music + Ability to toggle music in hub in SettingsMenu">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/util/Utils.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/util/file/ConfigFile.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/util/file/DispatchFile.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/settings/SettingsMenu.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/settings/SettingsMenu.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/Hub.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/Hub.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/command/NexusCommand.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/command/NexusCommand.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/cosmetics/CosmeticsMenu.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/cosmetics/CosmeticsMenu.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/listener/AntiListener.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/listener/AntiListener.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/listener/PlayerListener.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/listener/PlayerListener.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/processor/NexusSettingsProcessor.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/processor/NexusSettingsProcessor.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/tab/TabProvider.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyzeria/hub/tab/TabProvider.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -193,7 +201,14 @@
       <option name="project" value="LOCAL" />
       <updated>1642996476454</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="Music + Ability to toggle music in hub in SettingsMenu">
+      <created>1643089377225</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1643089377225</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -219,6 +234,7 @@
     <MESSAGE value="took out expire from scoreboard since its too long :shrug:" />
     <MESSAGE value="fixed memory leak lol" />
     <MESSAGE value="New mongo db uri + prepare for switching to docker" />
-    <option name="LAST_COMMIT_MESSAGE" value="New mongo db uri + prepare for switching to docker" />
+    <MESSAGE value="Music + Ability to toggle music in hub in SettingsMenu" />
+    <option name="LAST_COMMIT_MESSAGE" value="Music + Ability to toggle music in hub in SettingsMenu" />
   </component>
 </project>

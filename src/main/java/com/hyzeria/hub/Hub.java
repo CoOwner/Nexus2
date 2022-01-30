@@ -23,6 +23,7 @@ import com.hyzeria.hub.util.external.Button;
 import com.mongodb.client.model.Filters;
 import lombok.Getter;
 import me.lucko.helper.Events;
+import org.bukkit.Location;
 import org.bukkit.entity.Entity;
 import org.bukkit.entity.Player;
 import org.bukkit.event.player.AsyncPlayerPreLoginEvent;
@@ -61,7 +62,7 @@ public class Hub extends JavaPlugin implements PluginMessageListener {
     private final PlayerCache<PersistentNexusPlayer> persistentPlayerCache = new BasicPlayerCache<>();
     private int globalCount;
     final ConfigFactory configFactory = ConfigFactory.newFactory(this);
-
+    private Location spawnLocation;
 
 
     @Override
@@ -93,7 +94,7 @@ public class Hub extends JavaPlugin implements PluginMessageListener {
         System.out.println("[Nexus] Commands registered");
 
         //End ACF Loader
-        FrozenTabHandler.setLayoutProvider(new TabProvider());
+//        FrozenTabHandler.setLayoutProvider(new TabProvider());
 
 //        ImmutableList.of(
 //                SettingsCommand.class,
@@ -185,4 +186,6 @@ public class Hub extends JavaPlugin implements PluginMessageListener {
         }
 
     }
+
+
 }

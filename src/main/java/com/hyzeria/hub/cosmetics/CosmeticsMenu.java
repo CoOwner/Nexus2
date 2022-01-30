@@ -129,6 +129,6 @@ public class CosmeticsMenu extends Menu {
 
 //    @Override
     public int size(Player player) {
-        return 27;
+        return 28;
     }
 }

@@ -3,6 +3,8 @@ package com.hyzeria.hub.listener;
 import com.google.common.collect.Lists;
 import com.hyzeria.hub.Hub;
 import com.hyzeria.hub.cosmetics.CosmeticPlayer;
+import com.hyzeria.hub.util.Utils;
+import com.hyzeria.hub.util.file.ConfigFile;
 import io.papermc.lib.PaperLib;
 import lombok.RequiredArgsConstructor;
 import me.lucko.helper.Schedulers;
@@ -80,6 +82,7 @@ public class PlayerListener implements Listener {
         player.setHealth(20);
         player.setFoodLevel(20);
         player.setGameMode(GameMode.ADVENTURE);
+//        player.teleport(this.plugin.getSpawnLocation());
 
         player.setWalkSpeed(0.5F);
 
