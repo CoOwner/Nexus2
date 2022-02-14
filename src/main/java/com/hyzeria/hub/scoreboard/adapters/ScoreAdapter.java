@@ -65,7 +65,7 @@ public class ScoreAdapter implements BiConsumer<Player, LinkedList<String>> {
             lines.add("&a&b&7&m------------------");
             lines.add("&7" + formatter.format(date));
             lines.add("");
-            lines.add("&ePlayers: &b" + Hub.getInstance().getGlobalCount() + "&e/&b2,021");
+            lines.add("&ePlayers: &b" + Hub.getInstance().getGlobalCount() + "&e/&b2,022");
             lines.add("");
             lines.add("&dYou:");
             if (Pivot.INSTANCE.getDisguiseManager().isDisguised(player.getUniqueId())) {

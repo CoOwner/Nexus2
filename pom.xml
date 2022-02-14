@@ -90,16 +90,16 @@
             <url>https://repo1.maven.org/maven2/</url>
         </repository>
         <repository>
-            <id>jitpack.io</id>
-            <url>https://jitpack.io</url>
-        </repository>
-        <repository>
             <id>spigotmc-repo</id>
             <url>https://hub.spigotmc.org/nexus/content/repositories/snapshots/</url>
         </repository>
         <repository>
             <id>aikar</id>
             <url>https://repo.aikar.co/content/groups/aikar/</url>
+        </repository>
+        <repository>
+            <id>jitpack.io</id>
+            <url>https://jitpack.io</url>
         </repository>
         <repository>
             <id>sonatype</id>
@@ -109,6 +109,7 @@
             <id>papermc</id>
             <url>https://papermc.io/repo/repository/maven-public/</url>
         </repository>
+
     </repositories>
 
 
@@ -196,7 +197,13 @@
             <artifactId>mongo-java-driver</artifactId>
             <version>3.12.10</version>
         </dependency>
-
+<!--            NV6 APIs-->
+        <dependency>
+            <groupId>com.github.NoSequel</groupId>
+            <artifactId>TabAPI</artifactId>
+            <version>4c52c71abb</version>
+            <scope>compile</scope>
+        </dependency>
     </dependencies>
 
 </project>

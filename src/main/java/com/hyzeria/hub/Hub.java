@@ -21,6 +21,7 @@ import com.hyzeria.hub.tab.TabProvider;
 import com.hyzeria.hub.util.builder.ItemBuilder;
 import com.hyzeria.hub.util.external.Button;
 import com.mongodb.client.model.Filters;
+import io.github.nosequel.tab.shared.TabHandler;
 import lombok.Getter;
 import me.lucko.helper.Events;
 import org.bukkit.Location;
@@ -92,6 +93,8 @@ public class Hub extends JavaPlugin implements PluginMessageListener {
         manager.enableUnstableAPI("help");
 
         System.out.println("[Nexus] Commands registered");
+//Tab API
+        new TabHandler(new TabProvider(), this, 20L);
 
         //End ACF Loader
 //        FrozenTabHandler.setLayoutProvider(new TabProvider());
