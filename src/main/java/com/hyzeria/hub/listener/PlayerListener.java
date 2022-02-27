@@ -30,6 +30,7 @@ import com.hyzeria.hub.menu.RuleAgreementMenu;
 import com.hyzeria.hub.player.impl.PersistentNexusPlayer;
 import rip.mine.pivot.Pivot;
 import rip.mine.pivot.PivotConstants;
+import rip.mine.pivot.player.PlayerData;
 import rip.mine.pivot.util.CC;
 import rip.mine.pivot.util.Clickable;
 import rip.mine.pivot.util.ServerUtil;
@@ -141,8 +142,10 @@ public class PlayerListener implements Listener {
     public void onPlayerQuit(PlayerQuitEvent event) {
         CosmeticPlayer cosmeticPlayer = this.plugin.getCosmeticManager().removeData(event.getPlayer());
 
+        //save cosmetics
         if(cosmeticPlayer != null) {
             cosmeticPlayer.save();
+            Hub.getInstance().logConsole("Saved CosmeticPlayer for " + event.getPlayer().getName());
         }
     }
 

@@ -57,16 +57,6 @@ public class TabProvider implements TabElementHandler {
         element.add(0, 19, ChatColor.YELLOW.toString() + ChatColor.BOLD + "buy.mine.rip");
         element.add(1, 19, ChatColor.YELLOW.toString() + ChatColor.BOLD + "mine.rip");
         element.add(2, 19, ChatColor.YELLOW.toString() + ChatColor.BOLD + "discord.mine.rip");
-//        element.add(0, 3, ChatColor.DARK_AQUA + ChatColor.BOLD.toString() + "Store");
-//        element.add(0, 4, ChatColor.GRAY + "store.hcspirit.net");
-//        element.add(1, 0, ChatColor.DARK_AQUA + ChatColor.BOLD.toString() + "HCSpirit Network");
-//
-//        element.add(1, 3, ChatColor.DARK_AQUA + ChatColor.BOLD.toString() + "Player Info");
-//        element.add(1, 4, ChatColor.GRAY + "Rank: " );
-//        element.add(1, 5, ChatColor.GRAY + "Experience: " );
-//
-//        element.add(2, 3, ChatColor.DARK_AQUA + ChatColor.BOLD.toString() + "Discord");
-//        element.add(2, 4, ChatColor.GRAY + "discord.hcspirit.net");
 
         return element;
     }

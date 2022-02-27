@@ -86,6 +86,9 @@ public class CosmeticPlayer {
             part.addProperty("enchanted", armorPart.isEnchanted());
 
             array.add(part);
+            Hub.getInstance().logConsole("&4[NEXUS-DEBUG] &eSaving part: " + part.toString());
+            Hub.getInstance().logConsole("&4[NEXUS-DEBUG] &eSaving Player Data: " + document.toJson());
+            Hub.getInstance().logConsole("&4[NEXUS-DEBUG] &eSaving data: " + array.toString());
         }
 
         document.put("armor_parts", array.toString());
@@ -98,6 +101,7 @@ public class CosmeticPlayer {
                 document,
                 new ReplaceOptions().upsert(true)
         );
+        Hub.getInstance().logConsole("&4[NEXUS-DEBUG] &eSaving Player Data: " + document.toJson());
     }
 
     public void fillParts() {

@@ -1,18 +1,21 @@
 package com.hyzeria.hub.scoreboard;
 
+import com.hyzeria.hub.Hub;
 import com.hyzeria.hub.scoreboard.adapters.BannedScore;
 import com.hyzeria.hub.scoreboard.adapters.ScoreAdapter;
 import org.bukkit.entity.Player;
 import rip.mine.pivot.util.ServerUtil;
+import com.hyzeria.hub.scoreboard.ScoreboardAnimation;
 import rip.mine.spartan.scoreboard.ScoreboardConfiguration;
 import rip.mine.spartan.scoreboard.TitleGetter;
 import rip.mine.spartan.util.LinkedList;
 
-//TODO: Fix this scoreboard to make the scoreboard title return the server name and also make a banned scoreboard
 
 /**
  * Created by DaddyDombo daddydombo@gmail.com on 9/18/2020.
  */
+
+//todo: fix this bullshit animation
 
     public final class HubScoreboardConfiguration {
         //Make scoreboard title return Hub Restricted on server with name Hub Restricted and on servers called Hub return the scorebo
@@ -37,7 +40,9 @@ import rip.mine.spartan.util.LinkedList;
 //                            }));
 //            return configuration;
 //        } else {
-            configuration.setTitleGetter(new TitleGetter("&6&lMineRIP "));
+        //Set Animated Title
+            configuration.setTitleGetter(new TitleGetter(Hub.getInstance().getScoreboardAnimation().getDisplayTitle()));
+//            configuration.setTitleGetter(new TitleGetter("&6&lMineRIP "));
             System.out.println("NOrmal hub");
             configuration.setScoreGetter(
                     new MultiPlexingScoreGetter(new ScoreAdapter(),

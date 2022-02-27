@@ -17,6 +17,7 @@ import com.hyzeria.hub.player.impl.PersistentNexusPlayer;
 import com.hyzeria.hub.processor.NexusSettingsProcessor;
 import com.hyzeria.hub.scoreboard.HubScoreboardConfiguration;
 import com.hyzeria.hub.handler.StorageHandler;
+import com.hyzeria.hub.scoreboard.ScoreboardAnimation;
 import com.hyzeria.hub.tab.TabProvider;
 import com.hyzeria.hub.util.builder.ItemBuilder;
 import com.hyzeria.hub.util.external.Button;
@@ -30,6 +31,7 @@ import org.bukkit.entity.Player;
 import org.bukkit.event.player.AsyncPlayerPreLoginEvent;
 import org.bukkit.plugin.java.JavaPlugin;
 import org.bukkit.plugin.messaging.PluginMessageListener;
+import rip.mine.pivot.util.Color;
 import rip.mine.spartan.command.FrozenCommandHandler;
 import rip.mine.spartan.scoreboard.FrozenScoreboardHandler;
 import com.hyzeria.hub.cache.impl.BasicPlayerCache;
@@ -54,6 +56,7 @@ public class Hub extends JavaPlugin implements PluginMessageListener {
 
     @Getter
     private static Hub instance;
+    private ScoreboardAnimation scoreboardAnimation;
 
     private ItemManager itemManager;
     private ServerSelectorManager serverSelectorManager;
@@ -69,7 +72,9 @@ public class Hub extends JavaPlugin implements PluginMessageListener {
     @Override
     public void onEnable() {
         instance = this;
+        Hub.getInstance().logConsole("&c[&bNexus&c] &eLoading Nexus Version: &a&l" + this.getDescription().getVersion());
         this.settingsProcessor = this.configFactory.fromFile("options", NexusSettingsProcessor.class);
+        this.scoreboardAnimation = new ScoreboardAnimation(this, 5L);
 
         this.serverSelectorManager = new ServerSelectorManager(this);
         this.itemManager = new ItemManager(this);
@@ -87,41 +92,23 @@ public class Hub extends JavaPlugin implements PluginMessageListener {
 
 
         //ACF Loader
+        Hub.getInstance().logConsole("&c[&bNexus&c] &eLoading command framework...");
+        Hub.getInstance().logConsole("&c[&bNexus&c] &a&lSuccessfully hooked into ACF! ");
         PaperCommandManager manager = new PaperCommandManager(this);
-
+        this.logConsole("&c[&bNexus&c] &eUsing PaperCommand Manager from ACF.");
+        this.logConsole("&c[&bNexus&c] &eLoading commands...");
         manager.registerCommand(new NexusCommand(this));
+        this.logConsole("&c[&bNexus&c] &eRegistered command NexusComand!");
         manager.enableUnstableAPI("help");
 
-        System.out.println("[Nexus] Commands registered");
+        Hub.getInstance().logConsole("&c[&bNexus&c] &eCommand &asuccessfully &eframework loaded! ");
 //Tab API
         new TabHandler(new TabProvider(), this, 20L);
 
         //End ACF Loader
-//        FrozenTabHandler.setLayoutProvider(new TabProvider());
 
-//        ImmutableList.of(
-//                SettingsCommand.class,
-//                CosmeticsCommand.class
-//        ).forEach(Spartan.getInstance().getCommandHandler()::registerClass);
 
         FrozenCommandHandler.registerAll(this);
-        System.out.println("[Spartan] Commands registered!");
-        System.out.println("[Spartan] Loading scoreboard...");
-        System.out.println("[Spartan] Scoreboard loaded!");
-        System.out.println("[Nexus] Loading nexus...");
-        System.out.println("[MongoDB] Connecting to database...");
-        System.out.println("[MongoDB] Connected!");
-        System.out.println("[MongoDB] Loading data...");
-        System.out.println("[MongoDB] Data loaded!");
-        System.out.println("[MongoDB] Loading players...");
-        System.out.println("[MongoDB] Players loaded!");
-        System.out.println("[MongoDB] Loading servers...");
-        System.out.println("[MongoDB] Servers loaded!");
-        System.out.println("[MongoDB] Loading cosmetics...");
-        System.out.println("[MongoDB] Cosmetics loaded!");
-        System.out.println("[MongoDB] Loading pets...");
-        System.out.println("[MongoDB] Pets loaded!");
-        System.out.println("[Nexus] Nexus loaded!");
 
 
 
@@ -130,6 +117,7 @@ public class Hub extends JavaPlugin implements PluginMessageListener {
         this.getServer().getMessenger().registerIncomingPluginChannel(this, "BungeeCord", this);
 
         FrozenScoreboardHandler.setConfiguration(HubScoreboardConfiguration.create());
+        Hub.getInstance().logConsole("&c[&bNexus&c] &eSuccessfully loaded Nexus: &a&l" + this.getDescription().getVersion());
     }
 
     private void setupListeners() {
@@ -159,21 +147,17 @@ public class Hub extends JavaPlugin implements PluginMessageListener {
         });
     }
 
+    public ScoreboardAnimation getScoreboardAnimation() {
+        return this.scoreboardAnimation;
+    }
+
     @Override
     public void onDisable() {
 
         this.petManager.getSpawnedPets().values().forEach(Entity::remove);
         this.petManager.getSpawnedPets().clear();
-        System.out.println("[Nexus] Disabling Spartan Hook...");
-        System.out.println("[Nexus] Disabled Spartan Hook...!");
-        System.out.println("[Nexus] Saving nexus...");
-        System.out.println("[Nexus] Nexus saved!");
-        System.out.println("[Nexus] Saving players...");
-        System.out.println("[Nexus] Players saved!");
-        System.out.println("[Nexus] Saving cosmetics...");
-        System.out.println("[Nexus] Cosmetics saved!");
-        System.out.println("[Nexus] Disabling nexus...");
-        System.out.println("[Nexus] Nexus disabled!");
+        this.logConsole("&c[&bNexus&c] &cDisconnected from &aMongoDB");
+        this.logConsole("&c[&bNexus&c] &cDisabled Nexus: &a&l" + this.getDescription().getVersion());
     }
 
     @Override
@@ -188,6 +172,10 @@ public class Hub extends JavaPlugin implements PluginMessageListener {
 
         }
 
+    }
+
+    public void logConsole(String message) {
+        this.getServer().getConsoleSender().sendMessage(Color.translate(message));
     }
 
 
