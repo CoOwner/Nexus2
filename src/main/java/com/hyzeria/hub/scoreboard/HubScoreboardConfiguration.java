@@ -41,7 +41,13 @@ import rip.mine.spartan.util.LinkedList;
 //            return configuration;
 //        } else {
         //Set Animated Title
-            configuration.setTitleGetter(new TitleGetter(Hub.getInstance().getScoreboardAnimation().getDisplayTitle()));
+        configuration.setTitleGetter(new TitleGetter() {
+
+            @Override
+            public String getTitle(Player player) {
+                return Hub.getInstance().getScoreboardAnimation().getDisplayTitle();
+            }
+        });
 //            configuration.setTitleGetter(new TitleGetter("&6&lMineRIP "));
             System.out.println("NOrmal hub");
             configuration.setScoreGetter(
